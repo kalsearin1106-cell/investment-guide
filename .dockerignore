@@ -1,0 +1,23 @@
+*
+!package.json
+!financial-seed.json
+!*.js
+!*.css
+!*.html
+!assets/
+!assets/fonts/
+!assets/fonts/**
+!assets/brand/
+!assets/brand/wordmark.svg
+!assets/brand/analysis-live.png
+!assets/documents/
+!assets/documents/service-introduction.pdf
+sample-trade.js
+!requirements-market.txt
+!global-market-worker.py
+
+# Company report test data and mocks are never shipped
+fixtures/
+mock/
+data/
+scripts/

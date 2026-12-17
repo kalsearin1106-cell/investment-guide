@@ -1,0 +1,108 @@
+html body .home-start-path small,html body #featureView .ws-inspector summary,html body #featureView .ws-inspector summary span,html body #featureView .ws-inspector .analysis-detail-link{color:var(--ws-link)!important}
+html body #featureView .state-error{color:var(--negative)!important;background:var(--ws-loss-bg)!important}
+html body #featureView .state-missing,html body #featureView .state-partial{color:var(--warning)!important;background:var(--warning-bg)!important}
+html body #featureView.workspace-analysis .chart-card{min-width:0!important}
+html body #featureView.workspace-analysis{padding-top:0!important;grid-template-rows:auto auto minmax(0,1fr)!important}
+html body #featureView.workspace-analysis .analysis-layout{min-height:0;min-width:0}
+/* The two summary cards respond to available chart width, including when the inspector is open. */
+@container chart (max-width:790px){
+ html body #featureView.workspace-analysis #analysisPriceComparison>div{padding:8px 10px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison .ws-price-note{grid-area:3 / 1 / 4 / -1;text-align:left}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-latest-price strong{grid-area:2 / 1 / 3 / -1}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices .ws-price-note{grid-area:2 / 2;text-align:right}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-latest-price{align-content:space-between}
+ html body #featureView.workspace-analysis .selection-footer>span{display:none!important}
+}
+@container chart (max-width:690px){
+ html body #featureView.workspace-analysis #analysisPriceComparison{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)!important;gap:6px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison>div{grid-template-columns:1fr;display:flex!important;align-items:flex-start;justify-content:center;flex-direction:column;row-gap:3px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices dl{display:flex!important;gap:6px 11px!important;margin:0!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices dl>div+div{padding-left:10px}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices .ws-price-note{display:none!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-latest-price strong{align-self:flex-start}
+ html body #featureView.workspace-analysis #analysisPriceComparison :is(.ws-price-note,.ws-price-date){align-self:flex-start;text-align:left;white-space:normal}
+ html body #featureView.workspace-analysis #analysisPriceComparison :is(dd,strong){font-size:17px!important}
+ html body #featureView.workspace-analysis .selection-footer #selectionSummary .range-dates{display:none}
+ html body #featureView.workspace-analysis #selectionSummary{column-gap:8px!important;justify-content:space-between;flex:1}
+}
+@container chart (max-width:455px){
+ html body #featureView.workspace-analysis #analysisPriceComparison>div{padding:7px 8px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison :is(h4,dt,dd,small,strong){letter-spacing:-.3px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices dl{width:100%;display:grid!important;grid-template-columns:auto!important;gap:1px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices dl>div{display:flex!important;flex-wrap:wrap!important;gap:2px!important;align-items:baseline;justify-content:space-between;padding:0!important;border:0!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison h4{font-size:13px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison dt,html body #featureView.workspace-analysis #analysisPriceComparison small{font-size:11.5px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison dd{font-size:15px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-latest-price strong{font-size:17px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison :is(.ws-price-date,.ws-price-note){line-height:1.3!important}
+ html body #featureView.workspace-analysis #technicalChart>.chart-context{font-size:11.5px!important}
+ html body #featureView.workspace-analysis #technicalChart :is(.chart-axis,.panel-label){font-size:12px!important}
+ html body #featureView.workspace-analysis .selection-footer :is(span:not(.material-symbols-rounded),strong){font-size:12px!important}
+ html body #featureView.workspace-analysis #selectionSummary .range-change{padding:3px 5px}
+ html body #featureView.workspace-analysis #selectionSummary{column-gap:4px!important}
+}
+@container chart (max-width:314px){
+ html body #featureView.workspace-analysis #analysisPriceComparison{grid-template-columns:minmax(0,1.21fr) minmax(0,1fr)!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison :is(small,dt){font-size:11px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison dd{font-size:14px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison .analysis-latest-price strong{font-size:15px!important}
+ html body #featureView.workspace-analysis .selection-footer :is(span:not(.material-symbols-rounded),strong){font-size:11px!important}
+}
+@media (min-width:768px) and (max-width:1120px){
+ html body #featureView.workspace-analysis .feature-header .header-actions button{font-size:12px!important;padding:6px 8px!important}
+ html body #featureView.workspace-analysis .analysis-toolbar :is(button,summary){font-size:12px!important;padding:5px 7px!important}
+ html body .ws-inspector .ws-inspector-tabs button{font-size:13px!important}
+}
+@media (min-width:768px) and (max-height:800px){
+ html body .site-footer{flex-basis:24px!important;height:24px!important;padding-block:2px!important}
+ html body .ws-notice{flex-basis:28px}
+ html body .workspace-tabs{flex-basis:34px;margin-bottom:6px}
+ html body #featureView.workspace-analysis{gap:7px!important}
+ html body #featureView.workspace-analysis .feature-header .analysis-stock-title{font-size:22px!important}
+ html body #featureView.workspace-analysis .feature-header p{margin-top:2px!important;font-size:12px!important}
+ html body #featureView.workspace-analysis .analysis-toolbar{min-height:38px;padding-block:3px!important}
+ html body #featureView.workspace-analysis .chart-card{padding:8px 11px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison>div{padding-block:7px!important;row-gap:2px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison{margin:0 0 4px!important}
+ html body #featureView.workspace-analysis .selection-footer{margin:3px 0 0!important;padding-top:3px!important}
+ html body .ws-inspector .ws-inspector-heading{flex-basis:33px}
+ html body .ws-inspector .ws-inspector-tabs{flex-basis:35px}
+ html body .ws-inspector .ws-panel-intro small{display:none!important}
+ html body #featureView.workspace-analysis .tool-setting-row button{min-height:33px!important;padding:6px 8px!important}
+}
+@media (max-width:767px){
+ html body #featureView.workspace-analysis{grid-template-rows:auto auto auto minmax(0,1fr)!important;gap:6px!important}
+ html body #featureView.workspace-analysis .feature-header .analysis-stock-title small{font-size:12px!important}
+ html body #featureView.workspace-analysis .feature-header p{font-size:11.5px!important;line-height:1.4!important}
+ html body .ws-notice{flex-basis:25px;font-size:11.5px!important}
+ html body .ws-notice .ws-demo,html body .ws-notice button,html body .ws-notice>span{font-size:11.5px!important}
+ html body .ws-notice>span{gap:6px}
+ html body .ws-notice .ws-version{display:none}
+ html body .workspace-tabs{flex-basis:36px;gap:14px;margin-bottom:5px}
+ html body .workspace-tabs>button{font-size:13px!important;padding-inline:0}
+ html body #featureView.workspace-analysis .analysis-toolbar :is(button,summary){font-size:12px!important;min-height:29px!important;padding:5px 6px!important}
+ html body #featureView.workspace-analysis .analysis-toolbar{gap:5px!important;justify-content:space-between!important}
+ html body #featureView.workspace-analysis .analysis-toolbar .analysis-indicator-options{margin:0!important}
+ html body #featureView.workspace-analysis .ws-actions-menu>summary{font-size:12px!important}
+ html body #featureView.workspace-analysis .feature-header .header-actions button{min-height:34px!important}
+ html body #featureView.workspace-analysis #analysisPriceComparison{margin-bottom:4px!important}
+ html body #featureView.workspace-analysis .selection-footer{margin-top:2px!important;padding-top:3px!important}
+ html body #featureView.workspace-analysis .ws-mobile-switch button{font-size:13px!important;padding:6px}
+ html body #featureView.workspace-analysis .chart-card{padding:7px!important}
+}
+@media (max-width:360px){
+ html body #featureView.workspace-analysis .analysis-toolbar :is(button,summary){font-size:11.5px!important;padding:5px 4px!important}
+ html body .workspace-tabs{gap:10px}
+ html body #featureView.workspace-analysis .feature-header .analysis-stock-title{font-size:18px!important}
+}
+@media (max-width:767px) and (max-height:730px){
+ html body.ws-analysis-active .ws-notice{flex-basis:22px}
+ html body.ws-analysis-active .workspace-tabs{display:none!important}
+ html body.ws-analysis-active .workspace-tabs{flex-basis:30px!important;margin:1px 0 4px}
+ html body #featureView.workspace-analysis .feature-header p{display:none}
+ html body #featureView.workspace-analysis .chart-card{padding:5px 6px!important}
+ html body #featureView.workspace-analysis .analysis-toolbar{height:34px!important;min-height:34px!important;padding:1px 2px!important}
+ html body #featureView.workspace-analysis{gap:4px!important}
+ html body #featureView.workspace-analysis .ws-mobile-switch button{padding:4px}
+ html body #featureView.workspace-analysis .selection-footer{min-height:26px!important}
+}

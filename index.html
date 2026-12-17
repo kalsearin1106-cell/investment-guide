@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="투자 길잡이 - 주식 차트 패턴을 객관적으로 탐색하는 개인용 리서치 도구" />
+    <title>투자 길잡이</title>
+    <link rel="icon" href="data:," />
+    <script src="./display-preferences.js"></script>
+    <link rel="preload" href="./assets/fonts/pretendard-variable.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="pattern.css">
+  <link rel="stylesheet" href="backtest.css">
+  <link rel="stylesheet" href="portfolio-history.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="theme-toggle.css">
+  <link rel="stylesheet" href="mobile-layout.css">
+  <link rel="stylesheet" href="topbar.css">
+  <link rel="stylesheet" href="home-start.css">
+  <script src="theme.js"></script>
+  <script type="module" src="./i18n.js"></script>
+  <link rel="stylesheet" href="financial.css">
+  <link rel="stylesheet" href="trade.css">
+  <link rel="stylesheet" href="maintenance.css">
+  <link rel="stylesheet" href="readability.css">
+  <style id="market-navigation-styles">
+    .sidebar.market-navigation>nav{display:flex;flex-direction:column;gap:14px;flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
+    .sidebar.market-navigation .market-nav-group,.sidebar.market-navigation .market-nav-common{flex-shrink:0;min-width:0}
+    .sidebar.market-navigation .market-nav-group+.market-nav-group,.sidebar.market-navigation .market-nav-common{border-top:1px solid rgba(173,191,211,.22);padding-top:12px}
+    .sidebar.market-navigation .market-nav-heading{display:flex;align-items:center;gap:10px;min-height:40px;padding:8px 14px;margin:0 0 5px;list-style:none;border-radius:8px;color:#a7bdd7;font-size:max(13px,calc(var(--reading-size,18px)*.75));font-weight:600;line-height:1.5;cursor:pointer;user-select:none}
+    .sidebar.market-navigation .market-nav-heading::-webkit-details-marker{display:none}
+    .sidebar.market-navigation .market-nav-heading::marker{content:""}
+    .sidebar.market-navigation .market-nav-heading:hover{background:rgba(255,255,255,.07);color:#dce6f2}
+    .sidebar.market-navigation .market-nav-heading:focus-visible,.sidebar.market-navigation .nav-item:focus-visible{outline:2px solid #8cbcff;outline-offset:-2px}
+    .sidebar.market-navigation .market-nav-heading>.material-symbols-rounded{font-size:22px;flex-shrink:0}
+    .sidebar.market-navigation .market-nav-label{min-width:0;overflow-wrap:anywhere}
+    .sidebar.market-navigation .market-nav-heading>.market-nav-chevron{font-size:18px;margin-left:auto;transition:transform .15s}
+    .sidebar.market-navigation .market-nav-group:not([open]) .market-nav-chevron{transform:rotate(-90deg)}
+    .sidebar.market-navigation .market-nav-links,.sidebar.market-navigation .market-nav-common{display:grid;gap:5px}
+    body.sidebar-collapsed .sidebar.market-navigation .market-nav-heading{padding-inline:0;justify-content:center}
+    body.sidebar-collapsed .sidebar.market-navigation .market-nav-label,body.sidebar-collapsed .sidebar.market-navigation .market-nav-chevron{display:none}
+    html[data-theme=dark] .sidebar.market-navigation .market-nav-heading{color:var(--secondary)}
+    html[data-theme=dark] .sidebar.market-navigation .market-nav-heading:hover{background:var(--subtle);color:var(--text)}
+    @media(min-width:768px) and (max-width:1200px){
+      .sidebar.market-navigation .market-nav-heading{padding-inline:0;justify-content:center}
+      .sidebar.market-navigation .market-nav-label,.sidebar.market-navigation .market-nav-chevron{display:none}
+    }
+    @media(max-width:767px){
+      body.mobile-nav-open .sidebar.market-navigation>nav{flex:1 1 auto;min-height:0;overflow-y:auto}
+      body.mobile-nav-open .sidebar.market-navigation .market-nav-heading{padding:10px;justify-content:flex-start;min-height:44px}
+      body.mobile-nav-open .sidebar.market-navigation .market-nav-label,body.mobile-nav-open .sidebar.market-navigation .market-nav-chevron{display:block}
+    }
+    @media(prefers-reduced-motion:reduce){.sidebar.market-navigation .market-nav-chevron{transition:none}}
+  </style>
+<link rel="stylesheet" href="/analysis-briefing.css">
+<link rel="stylesheet" href="/pattern-workbench.css">
+<link id="readableTypographyStyles" rel="stylesheet" href="/readable-typography.css">
+<link rel="stylesheet" href="/focus-layout.css">
+<link rel="stylesheet" href="/ui-balance.css">
+<link rel="stylesheet" href="/workspace.css"><link rel="stylesheet" href="/visibility.css"><link rel="stylesheet" href="/compact.css"><link rel="stylesheet" href="/short.css"><link rel="stylesheet" href="/task-panes.css"><link rel="stylesheet" href="/insight.css"><script src="/workspace.js" type="module"></script></head>
+  <body class="home-layout">
+    <aside class="sidebar market-navigation" id="mainNavigation" aria-label="주요 메뉴" tabindex="-1">
+      <button class="mobile-nav-close" type="button" aria-label="메뉴 닫기"><span class="material-symbols-rounded" aria-hidden="true">close</span> 닫기</button>
+      <button class="mobile-nav-search" type="button"><span class="material-symbols-rounded" aria-hidden="true">search</span> 종목 검색</button>
+      <a class="brand" href="#" aria-label="투자 길잡이 홈">
+        
+        <span>투자 길잡이</span>
+      </a>
+      <nav aria-label="시장별 메뉴">
+        <details class="market-nav-group" data-market-nav="stock" open>
+          <summary class="market-nav-heading" title="주식시장 메뉴">
+            <span class="material-symbols-rounded" aria-hidden="true">candlestick_chart</span>
+            <span class="market-nav-label">주식시장</span>
+            <span class="material-symbols-rounded market-nav-chevron" aria-hidden="true">expand_more</span>
+          </summary>
+          <div class="market-nav-links">
+            <a class="nav-item active" href="#home" data-view="home" aria-current="page"><span class="material-symbols-rounded" aria-hidden="true">home</span><span>홈</span></a>
+            <a class="nav-item" href="#stock-analysis" data-view="analysis"><span class="material-symbols-rounded" aria-hidden="true">monitoring</span><span>종목 분석</span></a>
+            <a class="nav-item" href="#financial" data-view="financial"><span class="material-symbols-rounded" aria-hidden="true">account_balance</span><span>재무 상태</span></a>
+            <a class="nav-item" href="#trade" data-view="trade"><span class="material-symbols-rounded" aria-hidden="true">import_export</span><span>대한민국 수출입</span></a>
+            <a class="nav-item" href="#pattern-search" data-view="pattern"><span class="material-symbols-rounded" aria-hidden="true">search</span><span>패턴 검색</span></a>
+            <a class="nav-item" href="#backtest" data-view="backtest"><span class="material-symbols-rounded" aria-hidden="true">account_tree</span><span>백테스트</span></a>
+            <a class="nav-item" href="#saved-analysis" data-view="saved"><span class="material-symbols-rounded" aria-hidden="true">folder</span><span>저장된 분석</span></a>
+          </div>
+        </details>
+        <div class="market-nav-common" role="group" aria-label="공통 메뉴">
+            <a class="nav-item" href="#settings" data-view="settings"><span class="material-symbols-rounded" aria-hidden="true">settings</span><span>설정</span></a>
+            <a class="nav-item" href="/company-report" data-admin-only hidden><span class="material-symbols-rounded" aria-hidden="true">summarize</span><span>기업 리포트</span></a>
+            <a class="nav-item" href="#mypage" data-view="mypage"><span class="material-symbols-rounded" aria-hidden="true">person</span><span>마이페이지</span></a>
+            <div class="nav-submenu" role="group" aria-label="마이페이지 세부 메뉴">
+              <a class="nav-item nav-subitem" href="#portfolio" data-view="portfolio" aria-label="나의 포트폴리오" title="나의 포트폴리오"><span class="material-symbols-rounded" aria-hidden="true">pie_chart</span><span>나의 포트폴리오</span></a>
+              <a class="nav-item nav-subitem" href="#watchlist" data-view="watchlist" aria-label="관심 종목" title="관심 종목"><span class="material-symbols-rounded" aria-hidden="true">star</span><span>관심 종목</span></a>
+              <a class="nav-item nav-subitem" href="#my-pattern-analysis" data-view="my-pattern-analysis" aria-label="나의 패턴 분석" title="나의 패턴 분석"><span class="material-symbols-rounded" aria-hidden="true">query_stats</span><span>나의 패턴 분석</span></a>
+            </div>
+        </div>
+      </nav>
+      <button class="collapse-button" type="button" aria-label="사이드바 접기"><span class="material-symbols-rounded" aria-hidden="true">keyboard_double_arrow_left</span> 사이드바 접기</button>
+    </aside>
+
+    <div class="page-shell">
+      <header class="topbar">
+<button class="mobile-menu" type="button" aria-label="메뉴 열기" aria-controls="mainNavigation" aria-expanded="false"><span class="material-symbols-rounded" aria-hidden="true">menu</span></button><h1>투자 길잡이</h1><span class="topbar-mobile-brand" aria-hidden="true">투자 길잡이</span><div class="global-search" role="search">
+          <span class="material-symbols-rounded search-icon" aria-hidden="true">search</span>
+          <select id="globalSearchMarket" data-stock-market aria-label="시장 선택"><option value="UNIFIED">통합검색</option></select>
+          <input id="globalSearch" type="search" autocomplete="off" aria-label="종목명 또는 티커 검색" placeholder="종목명, 코드 또는 티커 검색" />
+          <kbd>⌘ K</kbd>
+          <div class="search-panel" id="searchPanel" role="listbox" aria-label="검색 결과"></div>
+        </div>
+<div class="topbar-account-actions"><button id="layoutModeToggle" class="icon-button layout-mode-toggle" type="button" aria-label="PC 화면으로 전환"><span class="material-symbols-rounded" aria-hidden="true">desktop_windows</span><span data-layout-mode-label>PC</span></button><button id="homeDisplayShortcut" class="icon-button home-display-shortcut" type="button" aria-label="글씨 크기 조절" title="글씨 크기 조절" aria-haspopup="dialog" aria-controls="homeDisplaySizeDialog" aria-expanded="false"><span class="home-display-shortcut-icon" aria-hidden="true"><span class="home-display-shortcut-mark">가A</span></span><span class="home-display-shortcut-label"><span data-locale="ko">글씨</span><span data-locale="en">Text</span></span></button><div class="header-more"><button type="button" class="icon-button header-more-toggle" aria-label="언어·테마·알림·계정" aria-controls="headerMorePanel" aria-expanded="false"><span class="material-symbols-rounded" aria-hidden="true">more_horiz</span></button><div class="header-more-panel" id="headerMorePanel"><div class="topbar-lang" data-language-placeholder><button type="button" aria-pressed="true">한국어</button><button type="button">EN</button></div><button id="themeToggle" class="theme-toggle" type="button" role="switch" aria-label="다크 모드" aria-checked="false" title="다크 모드로 전환"><span class="material-symbols-rounded" aria-hidden="true">dark_mode</span><span class="theme-toggle-label">다크 모드</span><span class="theme-toggle-track" aria-hidden="true"><span></span></span></button><div class="notification-anchor">
+            <button id="notificationBell" class="icon-button notification-bell" type="button" aria-label="알림 열기" aria-expanded="false" aria-controls="notificationPanel"><span class="material-symbols-rounded" aria-hidden="true">notifications</span><span class="header-utility-label"><span data-locale="ko">알림</span><span data-locale="en">Notifications</span></span><span id="notificationDot" class="notification-dot" hidden></span></button>
+            <section id="notificationPanel" class="notification-panel" aria-label="작업 알림" hidden>
+              <header><div><h2>알림 <span id="notificationCount"></span></h2><p>패턴 검색과 백테스트 소식을 확인하세요.</p></div><button id="closeNotifications" class="icon-button" type="button" aria-label="알림 패널 닫기">×</button></header>
+              <div class="notification-toolbar"><span id="notificationSummary" role="status" aria-live="polite">새 알림이 없습니다</span><button id="readNotifications" class="link-button" type="button">모두 읽음</button></div>
+              <div id="notificationList" class="notification-list"></div>
+              <footer>최근 20개 · 이 탭을 열어 둔 동안 보관</footer>
+            </section>
+          </div><div class="topbar-identity"><div class="topbar-account" data-account-placeholder><a class="topbar-login" href="/login.html">로그인</a><a class="topbar-signup" href="/login.html?mode=signup">가입하기</a></div></div></div></div></div>
+</header>
+      <main id="home" class="home-dashboard">
+        <section class="status-strip" aria-label="데이터 상태">
+          <div class="fresh" id="liveStatus"><span class="status-dot loading"></span><strong>시장 데이터 연결 중</strong><span class="divider"></span><span id="fetchedAt">—</span></div>
+          <div class="market-times"><span>한국 시장 <i></i> <b id="krUpdatedAt">확인 중</b></span><span class="divider"></span><span>미국 시장 <i></i> <b id="usUpdatedAt">확인 중</b></span></div>
+          <button id="refreshBtn" class="text-button" type="button"><span class="material-symbols-rounded refresh-icon" aria-hidden="true">refresh</span><span>새로고침</span></button>
+        </section>
+
+
+        <section class="home-markets" aria-label="시장 현황"><div class="home-market-strip">        <section class="market-grid" aria-label="시장 국면">
+          <article class="market-card" data-market-card="kospi">
+            <div class="market-card-top"><div><span class="eyebrow">한국 시장</span><h2>KOSPI</h2></div><span class="data-badge">불러오는 중</span></div>
+            <div class="market-main"><strong data-field="price">—</strong><span data-field="change">— <small>(—)</small></span></div>
+            <div class="chart-row">
+              <svg class="sparkline" viewBox="0 0 420 72" role="img" aria-label="KOSPI 최근 추세 상승">
+                <defs><linearGradient id="greenFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16864a" stop-opacity=".2"/><stop offset="1" stop-color="#16864a" stop-opacity="0"/></linearGradient></defs>
+                <path class="area" d="M2 56 14 46 26 52 38 59 50 51 62 52 74 45 86 52 98 46 110 48 122 40 134 43 146 35 158 31 170 38 182 32 194 38 206 34 218 40 230 34 242 36 254 29 266 31 278 22 290 30 302 25 314 32 326 29 338 21 350 25 362 19 374 9 386 17 398 8 418 14V72H2Z"/>
+                <path class="line" d="M2 56 14 46 26 52 38 59 50 51 62 52 74 45 86 52 98 46 110 48 122 40 134 43 146 35 158 31 170 38 182 32 194 38 206 34 218 40 230 34 242 36 254 29 266 31 278 22 290 30 302 25 314 32 326 29 338 21 350 25 362 19 374 9 386 17 398 8 418 14"/>
+                <path class="baseline" d="M0 64h420"/>
+              </svg>
+              <dl><div><dt>고가</dt><dd data-field="high">—</dd></div><div><dt>저가</dt><dd data-field="low">—</dd></div><div><dt>거래량</dt><dd data-field="volume">—</dd></div></dl>
+            </div>
+            <div class="tags"><span class="tag positive"><span class="material-symbols-rounded" aria-hidden="true">trending_up</span> 상승 추세</span><span class="tag blue"><span class="material-symbols-rounded" aria-hidden="true">show_chart</span> 중간 변동성</span></div>
+          </article>
+
+          <article class="market-card" data-market-card="spy">
+            <div class="market-card-top"><div><span class="eyebrow">미국 시장</span><h2>S&amp;P 500 <small>SPY 프록시</small></h2></div><span class="data-badge">불러오는 중</span></div>
+            <div class="market-main"><strong data-field="price">—</strong><span data-field="change">— <small>(—)</small></span></div>
+            <div class="chart-row">
+              <svg class="sparkline" viewBox="0 0 420 72" role="img" aria-label="S&P 500 최근 추세 상승 후 횡보">
+                <path class="area" d="M2 58 14 51 26 54 38 49 50 52 62 57 74 51 86 42 98 45 110 38 122 42 134 35 146 32 158 38 170 36 182 29 194 23 206 18 218 22 230 15 242 17 254 16 266 18 278 18 290 22 302 25 314 32 326 37 338 34 350 42 362 36 374 39 386 33 398 37 418 34V72H2Z"/>
+                <path class="line" d="M2 58 14 51 26 54 38 49 50 52 62 57 74 51 86 42 98 45 110 38 122 42 134 35 146 32 158 38 170 36 182 29 194 23 206 18 218 22 230 15 242 17 254 16 266 18 278 18 290 22 302 25 314 32 326 37 338 34 350 42 362 36 374 39 386 33 398 37 418 34"/>
+                <path class="baseline" d="M0 64h420"/>
+              </svg>
+              <dl><div><dt>고가</dt><dd data-field="high">—</dd></div><div><dt>저가</dt><dd data-field="low">—</dd></div><div><dt>거래량</dt><dd data-field="volume">—</dd></div></dl>
+            </div>
+            <div class="tags"><span class="tag positive"><span class="material-symbols-rounded" aria-hidden="true">trending_up</span> 상승 추세</span><span class="tag blue"><span class="material-symbols-rounded" aria-hidden="true">show_chart</span> 중간 변동성</span></div>
+          </article>
+        </section>
+
+        <section id="globalMarketGrid" class="market-grid global-market-grid" aria-label="일본·독일 시장"><article class="market-card global-market-card market-placeholder"><div class="market-card-top"><h2>닛케이 225</h2></div><div class="market-main"><strong>—</strong></div></article><article class="market-card global-market-card market-placeholder"><div class="market-card-top"><h2>TOPIX</h2></div><div class="market-main"><strong>—</strong></div></article><article class="market-card global-market-card market-placeholder"><div class="market-card-top"><h2>DAX</h2></div><div class="market-main"><strong>—</strong></div></article></section>
+
+
+</div><button type="button" class="text-button" id="expandMarketCards" aria-expanded="false"><span data-locale="ko">시장 상세 펼치기</span><span data-locale="en">Expand market details</span></button></section>
+        <section class="home-workspace">
+        <section class="home-start" aria-labelledby="homeStartTitle">
+          <div class="home-start-head">
+            <h2 id="homeStartTitle">무엇을 분석해 볼까요?</h2>
+            <p><span data-locale="ko">종목을 바로 찾거나, 시장을 골라 검색 범위를 좁혀보세요.</span><span data-locale="en">Search across markets, or choose a market to narrow the results.</span></p>
+          </div>
+          <form id="homeStartForm" class="home-start-form" role="search">
+            <label class="home-start-field"><select id="homeStartMarket" data-stock-market aria-label="검색할 시장 선택"><option value="UNIFIED">통합검색</option></select><span class="home-start-divider" aria-hidden="true"></span><span class="material-symbols-rounded" aria-hidden="true">search</span><span class="sr-only" style="position:absolute;left:-9999px">분석할 종목</span><input type="search" autocomplete="off" placeholder="예: 삼성전자, 005930, AAPL"></label>
+            <button class="home-start-go" type="submit">분석 시작</button>
+          </form>
+          <div class="home-examples"><span data-locale="ko">종목 바로 열기</span><span data-locale="en">Open a stock</span><button type="button" data-sample="005930">삼성전자 · 005930</button><button type="button" data-sample="AAPL">Apple · AAPL</button></div>
+          <p id="homeStartStatus" class="home-start-status" role="status" aria-live="polite"></p>
+          <div class="home-start-paths">
+            <a class="home-start-path" href="#stock-analysis" data-view="analysis"><small>기본 분석</small><strong>지금 이 종목은 어떤 상태인가요?</strong><span>일·주·월봉의 추세와 낙폭을 비교하고 지표별 해석과 재무 상태를 확인합니다.</span></a>
+            <a class="home-start-path" href="#pattern-search" data-view="pattern"><small>심화 분석 · 쉬운 설명</small><strong>비슷했던 과거, 그 뒤엔 어땠나요?</strong><span>구간을 고르면 닮은 과거 사례와 이후 흐름을 찾고, 결과의 뜻과 한계를 쉬운 말로 설명합니다.</span></a>
+          </div>
+        </section>
+          <article class="card recent" id="pattern">
+            <div class="section-heading compact"><div><span class="section-kicker">RECENT ACTIVITY</span><h2>최근 분석 <small class="home-preview-count"><span data-locale="ko">최근 3개</span><span data-locale="en">Latest 3</span></small></h2></div><button class="link-button" id="openRecentHistory" data-app-action type="button">전체 보기 <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></button></div>
+            <div class="table-wrap"><table><thead><tr><th>종목</th><th>유형</th><th>주기·구간</th><th class="numeric">결과</th><th>상태</th><th>실행 시간</th></tr></thead><tbody id="homeRecentBody">
+              <tr><td colspan="6">최근 분석 기록이 없습니다. 종목 분석을 실행하면 여기에 표시됩니다.</td></tr>
+            </tbody></table></div>
+          </article>
+        </section>
+<details class="home-advanced"><summary><span data-locale="ko">프리셋·구간으로 시작</span><span data-locale="en">Start with a preset or period</span></summary>        <section class="workspace-grid">
+          <article class="card analysis-card" id="analysis">
+            <div class="section-heading"><div><span class="section-kicker">START ANALYSIS</span><h2>새 패턴 분석</h2></div><span class="step-pill">01 · 기준 설정</span></div>
+            <form id="analysisForm">
+              <div class="form-row"><label for="stockSelect">종목</label><button id="stockSelect" class="select-like" type="button"><span><span class="material-symbols-rounded" aria-hidden="true">search</span><b>종목명 또는 티커 검색</b></span><span class="material-symbols-rounded" aria-hidden="true">expand_more</span></button></div>
+              <div class="form-row"><label>기준 시간</label><div class="time-options" role="group" aria-label="기준 시간"><button class="selected" type="button">일봉</button><button type="button">주봉</button><button type="button">월봉</button></div></div>
+              <div class="form-row align-start"><label>분석 구간</label><div class="range-action"><button id="rangeBtn" class="outline-primary" type="button"><span class="material-symbols-rounded mini-chart" aria-hidden="true">show_chart</span> 차트에서 구간 선택</button><p>차트에서 시작점과 종료점을 드래그해 20–120봉을 지정하세요.</p></div></div>
+              <button class="primary-action" id="startBtn" type="submit" disabled>종목을 선택해 주세요 <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></button>
+            </form>
+          </article>
+
+          <article class="card quality-card">
+            <div class="section-heading"><div><span class="section-kicker">DATA HEALTH</span><h2>데이터 품질</h2></div><button class="link-button" data-app-action="data-quality" type="button">상세 보기 <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></button></div>
+            <div class="quality-list">
+              <div class="quality-item quality-status" role="status"><span id="qualityConnectionIcon" class="material-symbols-rounded" aria-hidden="true">sync</span><span><strong id="qualityConnectionTitle">시장 데이터 조회 중</strong><small id="qualityConnectionDescription">KOSPI 지수와 SPY 시세를 조회합니다.</small></span><time id="qualityUpdatedAt" title="마지막 정상 조회 시각">—</time></div>
+              <button class="quality-item" id="tradingHalts" data-app-action="data-quality" type="button"><span class="material-symbols-rounded warn" aria-hidden="true">info</span><span><strong id="tradingHaltsTitle">당일 거래정지 종목 · 조회 중</strong><small id="tradingHaltsDescription">국내 KOSPI·KOSDAQ · KRX/NXT 정지 상태를 조회합니다.</small></span><time id="tradingHaltsCount">—</time><span class="material-symbols-rounded arrow" aria-hidden="true">chevron_right</span></button>
+            </div>
+            <div class="quality-note"><span class="material-symbols-rounded" aria-hidden="true">info</span><p><strong>조회 기준</strong> · 오늘 조회한 국내 거래정지 상태입니다. 조회 시각과 정지 거래소는 상세에서 확인합니다.</p></div>
+          </article>
+        </section>
+
+</details>        <section class="lower-grid">
+          <article class="card presets" id="saved">
+            <div class="section-heading compact"><div><span class="section-kicker">SAVED PRESETS</span><h2>저장된 프리셋</h2></div><button class="link-button" id="openSavedLibrary" data-app-action type="button">전체 보기 <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span></button></div>
+            <div class="preset-grid" id="homePresetGrid">
+              <article class="preset-card"><button class="star-button" type="button" aria-label="10주 상승 수렴 즐겨찾기"><span class="material-symbols-rounded" aria-hidden="true">star</span></button><div class="preset-visual lines"><i></i><i></i><i></i></div><span class="preset-market">KOSPI · 일봉</span><h3>10주 상승 수렴</h3><p>가격 수렴 후 거래량 증가와 함께 상승 돌파</p><footer><span>50봉</span><time>09.01</time></footer></article>
+              <article class="preset-card"><button class="star-button active" type="button" aria-label="거래량 동반 돌파 즐겨찾기"><span class="material-symbols-rounded" aria-hidden="true">star</span></button><div class="preset-visual candles"><i></i><i></i><i></i><i></i><i></i></div><span class="preset-market">전체 시장 · 일봉</span><h3>거래량 동반 돌파</h3><p>저항선 돌파 시 거래량 1.5배 이상 증가</p><footer><span>40봉</span><time>08.28</time></footer></article>
+              <article class="preset-card"><button class="star-button" type="button" aria-label="하락 쐐기 패턴 즐겨찾기"><span class="material-symbols-rounded" aria-hidden="true">star</span></button><div class="preset-visual wedge"><i></i><i></i><i></i></div><span class="preset-market">S&amp;P 500 · 일봉</span><h3>하락 쐐기 패턴</h3><p>하락 추세 내 수렴 후 추세 반전 탐색</p><footer><span>60봉</span><time>08.20</time></footer></article>
+            </div>
+          </article>
+
+
+        </section>
+        <section id="featureView" class="feature-view" hidden aria-live="polite"></section>
+      </main>
+
+      <footer class="site-footer"><div><span>연구 · 참고용</span><p>자동주문, 매매 신호 또는 목표가격을 제공하지 않습니다.</p><nav aria-label="서비스 안내"><a href="/welcome"><span data-locale="ko">서비스 소개</span><span data-locale="en">Overview</span></a> · <a href="/guide"><span data-locale="ko">사용 가이드</span><span data-locale="en">User guide</span></a> · <span class="footer-contact"><span data-locale="ko">문의:</span><span data-locale="en">Contact:</span> support@my-finance-supporter.kro.kr</span></nav></div><p>© 2026 투자 길잡이.</p></footer>
+    </div>
+
+    <nav class="bottom-nav" aria-label="모바일 메뉴"><a class="active" href="#home" data-view="home"><span class="material-symbols-rounded" aria-hidden="true">home</span><span>홈</span></a><a href="#stock-analysis" data-view="analysis"><span class="material-symbols-rounded" aria-hidden="true">monitoring</span><span>분석</span></a><a href="#pattern-search" data-view="pattern"><span class="material-symbols-rounded" aria-hidden="true">search</span><span>검색</span></a><a href="#saved-analysis" data-view="saved"><span class="material-symbols-rounded" aria-hidden="true">folder</span><span>저장</span></a></nav>
+    <button class="mobile-nav-backdrop" type="button" aria-label="메뉴 닫기" tabindex="-1" hidden></button>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <dialog id="homeDisplaySizeDialog" class="home-display-dialog" aria-modal="true" aria-labelledby="homeDisplaySizeTitle" aria-describedby="homeDisplaySizeHelp">
+      <div class="home-display-dialog-head"><div><span class="section-kicker">화면 · 글씨</span><h2 id="homeDisplaySizeTitle">글씨 크기</h2></div><button class="home-display-close" type="button" data-close-display-size aria-label="닫기"><span class="material-symbols-rounded" aria-hidden="true">close</span></button></div>
+      <p id="homeDisplaySizeHelp" class="home-display-help">보기 편한 크기를 선택해 주세요. 홈과 다른 화면에 함께 적용돼요.</p>
+      <div id="homeDisplaySizeOptions" class="home-display-options" role="radiogroup" aria-label="글씨 크기 선택"></div>
+      <div class="home-display-preview"><span>미리보기</span><p id="homeDisplaySizePreview">종목과 시장 정보를 편하게 읽어 보세요.</p></div>
+      <p id="homeDisplaySizeStatus" class="home-display-status" role="status" aria-live="polite"></p>
+      <button id="applyHomeDisplaySize" class="home-display-apply" type="button">이 크기로 적용</button>
+    </dialog>
+    <dialog id="maintenanceDialog" class="maintenance-dialog" aria-modal="true" aria-labelledby="maintenanceTitle" aria-describedby="maintenanceMessage">
+      <span class="section-kicker">SERVICE NOTICE</span>
+      <h2 id="maintenanceTitle">서비스 점검 중입니다</h2>
+      <p id="maintenanceMessage">더 안정적인 서비스를 위해 점검을 진행하고 있습니다. 점검이 끝난 뒤 다시 이용해 주세요.</p>
+      <button type="button" data-dismiss-maintenance>확인</button>
+    </dialog>
+    <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-content"><button class="modal-close icon-button" type="button" aria-label="닫기" data-close-modal><span class="material-symbols-rounded" aria-hidden="true">close</span></button><span class="section-kicker">SEARCH STOCK</span><h2 id="modalTitle">분석할 종목 검색</h2><p>시장과 거래소를 먼저 선택한 뒤 종목명, 코드 또는 티커로 검색하세요.</p><select id="stockSearchMarket" class="stock-market-select" data-stock-market aria-label="검색할 시장 선택"><option value="UNIFIED">통합검색</option></select><small class="search-market-note">일본 종목은 7203 또는 7203.T, 독일 종목은 SAP.DE처럼 검색하세요. 해외 주식 검색 범위는 해당 상장 시장이며 지수 편입 여부를 보장하지 않습니다.</small><form id="stockSearchForm" class="stock-search-form"><input id="stockSearchInput" type="search" autocomplete="off" aria-label="분석할 종목 검색" placeholder="종목명·코드·티커 검색"><button class="secondary-button" type="submit">검색</button></form><div class="stock-options" id="stockOptions" aria-live="polite"></div></div>
+    </div>
+    <script src="./app.js" type="module"></script>
+    <script src="./features.js" type="module"></script>
+    <script src="./mobile-layout.js" defer></script>
+    <script src="./topbar.js" defer></script>
+    <script src="./home-start.js" type="module"></script>
+    <script src="./maintenance.js" defer></script>
+  </body>
+</html>

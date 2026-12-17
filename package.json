@@ -1,0 +1,10 @@
+{
+  "name": "market-pattern-lab-prototype",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev:live": "node tools/live-dev.mjs",
+    "test": "node --test --test-concurrency=2 tests/*.test.js"
+  }
+}

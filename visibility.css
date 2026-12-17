@@ -1,0 +1,123 @@
+/* Action text has a separate color from the fill behind white button text. */
+html:not([data-theme=dark]){
+ --ws-bg:#f2f5fa;--surface:#fff;--text:#142740;--secondary:#465973;--muted:#53647c;
+ --blue:#204ec3;--blue-dark:#153c9f;--blue-50:#edf3ff;--accent:#1849b7;--ws-link:#1648b7;
+ --subtle:#f4f7fb;--border:#d6dfea;--border-strong:#879ab2;
+ --positive:#006741;--positive-bg:#e3f5ec;--negative:#ac2540;--ws-loss-bg:#fff0f2;
+ --warning:#814506;--warning-bg:#fff3d8;--ws-axis:#405673;--ws-grid:#d8e0ec;
+ --ws-ring:#1040ad;--ws-selected-edge:#9bb8f8;--ws-sw:#8296b2;
+}
+html[data-theme=dark]{
+ --ws-bg:#0e1727;--surface:#172439;--text:#f1f6ff;--secondary:#c3d0e3;--muted:#b2c2db;
+ --blue:#2457d2;--blue-50:#233d68;--ws-link:#b2cfff;--accent:#b2cfff;--subtle:#202f47;
+ --border:#374b67;--border-strong:#758bb0;--positive:#68e5ac;--positive-bg:#123e36;
+ --negative:#ff9eae;--ws-loss-bg:#482535;--warning:#ffda89;--warning-bg:#493719;
+ --ws-axis:#c1d1e9;--ws-grid:#394c68;--ws-ring:#ffda89;--ws-selected-edge:#5179bd;--ws-sw:#9aafcb;
+}
+body{font-variant-numeric:tabular-nums}
+html body :is(button,a,input,summary,select,textarea,[tabindex]):focus-visible{outline:3px solid var(--ws-ring)!important;outline-offset:2px;box-shadow:0 0 0 2px var(--surface)!important}
+html body :is(input,textarea)::placeholder{color:var(--muted)!important;opacity:1}
+html body .sidebar .nav-item:not(.active),html body .workspace-tabs>button:not(.active),html body .ws-inspector-tabs>button:not(.active),html body .analysis-toolbar .toolbar-group button:not(.selected){color:var(--secondary)!important}
+html body .sidebar .nav-item{font-size:14px!important;font-weight:540}
+html body .sidebar .nav-item.active{background:var(--blue-50)!important;color:var(--ws-link)!important;font-weight:750!important;box-shadow:inset 3px 0 var(--ws-link)!important}
+html body .sidebar .nav-item:not(.active):hover,html body .workspace-tabs>button:hover,html body .ws-inspector-tabs>button:hover{color:var(--text)!important;background:var(--subtle)!important}
+html body .sidebar .market-nav-heading{font-size:12px!important}
+html body main .workspace-tabs>button.active,html body .ws-inspector-tabs>button.active{color:var(--ws-link)!important;border-bottom:3px solid var(--ws-link)!important}
+html body .workspace-tabs{gap:18px;flex-basis:42px;margin-bottom:10px}
+html body .workspace-tabs>button{font-size:15px!important;padding:3px 4px 6px;line-height:1.35}
+html .ws-notice{font-size:12px!important;flex-basis:33px;color:var(--secondary)!important}
+html .ws-notice>span{gap:10px}
+html body .ws-notice .ws-demo{display:inline-flex;align-items:center;gap:5px;padding:2px 7px;border-radius:5px;font-size:12px!important;background:var(--warning-bg);color:var(--warning)!important;font-weight:750}
+.ws-demo::before{content:'';height:6px;width:6px;border-radius:50%;background:currentColor}
+html .ws-version{border-left:1px solid var(--border-strong);padding-left:10px;color:var(--secondary)}
+html body .ws-notice button{color:var(--ws-link)!important;font-size:12px!important;font-weight:650}
+html body :is(.home-display-shortcut-mark,.home-display-shortcut-icon,.layout-mode-toggle .material-symbols-rounded,.ws-panel-intro button,.insight-label,.section-heading h2 small,#openRecentHistory,.link-button,.ws-color-row button,.ws-count){color:var(--ws-link)!important}
+html body .site-footer :is(p,span,a,nav){font-size:12px!important}
+html body .site-footer>div>span{color:var(--warning)!important;background:var(--warning-bg)!important;font-weight:650}
+html body .site-footer a{color:var(--ws-link)!important}
+html body .primary-button,html body #featureView .analysis-toolbar .toolbar-group button.selected{background:var(--blue)!important;color:white!important;border-color:var(--blue)!important}
+html body .primary-button:hover:not(:disabled){background:#113fa8!important}
+html body #featureView .primary-button:disabled{opacity:1!important;background:var(--subtle)!important;border-color:var(--border)!important;color:var(--secondary)!important;cursor:not-allowed}
+html body #featureView :is(.up,.positive-value),html body .market-main [data-field=change]:not(.negative-value){color:var(--positive)!important}
+html body #featureView :is(.down,.negative-value),html body .market-main .negative-value{color:var(--negative)!important}
+html body #featureView :is(#btResultValue,.btv-summary strong,.portfolio-value){font-variant-numeric:tabular-nums;font-weight:750}
+#featureView .focus-page-head p{color:var(--secondary)!important}
+html body #featureView :is(.easy-purpose,.btv-presets button,[data-candidate-index])[aria-pressed=true]{border-color:var(--ws-link)!important;box-shadow:inset 3px 0 var(--ws-link)}
+html body #featureView .focus-page-head{margin-block:0 12px!important}
+html body #featureView .feature-header p{color:var(--secondary)!important}
+html body #featureView.workspace-analysis .feature-header{padding-block:0!important;margin-top:0!important;min-height:0!important}
+html body #featureView.workspace-analysis .feature-header :is(p,.analysis-stock-title small){font-size:13px!important;line-height:1.4!important;color:var(--secondary)!important;font-weight:540!important}
+html body #featureView.workspace-analysis .feature-header .header-actions button{font-size:13px!important;padding:7px 11px!important;min-height:36px!important}
+html body #featureView.workspace-analysis .analysis-toolbar :is(button,summary){font-size:13px!important;line-height:1.35!important;min-height:32px!important}
+html body #featureView.workspace-analysis #downloadChart{color:var(--ws-link)!important}
+html body #featureView.workspace-analysis .analysis-toolbar .toolbar-group button:is(:hover,:focus-visible):not(.selected){background:var(--blue-50)!important;color:var(--ws-link)!important}
+html body #featureView.workspace-analysis .analysis-toolbar .ws-inspector-open{display:none!important}
+html body #featureView.workspace-analysis[data-ws-collapsed=true] .analysis-toolbar .ws-inspector-open{display:inline-flex!important}
+html body #featureView.workspace-analysis .chart-card{container:chart / inline-size;background:var(--surface)!important}
+html body #featureView.workspace-analysis #analysisPriceComparison{
+ display:grid!important;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)!important;gap:10px!important;line-height:1.3!important;
+}
+html body #featureView.workspace-analysis #analysisPriceComparison>div{
+ display:grid!important;align-items:center;align-content:center;column-gap:10px;row-gap:4px;background:var(--subtle)!important;
+ border-radius:7px;min-width:0;grid-template-columns:1fr auto;padding:10px 14px!important;
+}
+html body #featureView.workspace-analysis #analysisPriceComparison>.analysis-selected-prices{background:var(--blue-50)!important;box-shadow:inset 3px 0 var(--ws-link)}
+html body #featureView.workspace-analysis #analysisPriceComparison :is(h4,dt,dd,dl,strong,small){margin:0!important;line-height:1.35!important;letter-spacing:-.15px}
+html body #featureView.workspace-analysis #analysisPriceComparison h4{font-size:14px!important;color:var(--text)!important;font-weight:730;grid-area:1 / 1}
+html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices h4{color:var(--ws-link)!important}
+html body #featureView.workspace-analysis #analysisPriceComparison :is(small,dt){font-size:12px!important;font-weight:550;color:var(--secondary)!important}
+html body #featureView.workspace-analysis #analysisPriceComparison :is(.ws-price-date,.ws-price-note){text-align:right;white-space:nowrap}
+html body #featureView.workspace-analysis #analysisPriceComparison .ws-price-date{grid-area:1 / 2}
+html body #featureView.workspace-analysis #analysisPriceComparison .ws-price-note{grid-area:2 / 2;align-self:end}
+html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices dl{
+ grid-area:2 / 1 / 3 / -1;display:flex!important;align-items:center;flex-wrap:wrap;gap:10px 19px!important;justify-content:flex-start!important;
+}
+html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices dl>div{display:block!important;min-width:0}
+html body #featureView.workspace-analysis #analysisPriceComparison .analysis-selected-prices dl>div+div{padding-left:17px;border-left:1px solid var(--ws-selected-edge)}
+html body #featureView.workspace-analysis #analysisPriceComparison :is(dd,strong){color:var(--text)!important;font-size:clamp(19px,calc(var(--reading-size,18px) + 2px),26px)!important;font-weight:760;white-space:nowrap;font-variant-numeric:tabular-nums}
+html body #featureView.workspace-analysis #analysisPriceComparison .analysis-latest-price strong{grid-area:2 / 1;align-self:end;font-size:clamp(21px,calc(var(--reading-size,18px) + 5px),30px)!important}
+html body #featureView.workspace-analysis #technicalChart>.chart-context{font-size:12px!important;font-weight:600;color:var(--secondary)!important;flex-basis:21px}
+html body #featureView #technicalChart :is(.chart-axis,.panel-label){fill:var(--ws-axis)!important;font-weight:560;letter-spacing:0!important;font-size:clamp(12px, var(--chart-label-size),14px)!important;paint-order:stroke;stroke:var(--surface);stroke-width:2px;stroke-linejoin:round}
+html body #featureView #technicalChart .chart-grid{stroke:var(--ws-grid)!important}
+html body #featureView #technicalChart .selection-zone{fill:var(--ws-link)!important;fill-opacity:.07}
+html body #featureView #technicalChart .selection-handle{stroke:var(--ws-link)!important}
+html body #featureView #technicalChart :is(.indicator-line,.price-close-line){vector-effect:non-scaling-stroke}
+html body #featureView #technicalChart .indicator-line{stroke-width:1.7px}
+html body #featureView #technicalChart .price-candle line{vector-effect:non-scaling-stroke}
+html body #featureView.workspace-analysis .selection-footer{flex-basis:auto!important;min-height:32px!important;display:flex!important;align-items:center;justify-content:space-between;flex-wrap:wrap;line-height:1.3!important}
+html body #featureView.workspace-analysis .selection-footer :is(span:not(.material-symbols-rounded),strong),html body #featureView.workspace-analysis #selectionSummary{
+ font-size:13px!important;line-height:1.45!important;letter-spacing:-.1px
+}
+html body #featureView.workspace-analysis #selectionSummary{display:flex!important;gap:5px 12px!important;align-items:center;flex-wrap:wrap;color:var(--secondary)!important}
+html body #featureView.workspace-analysis #selectionSummary strong{color:var(--ws-link)!important;font-weight:720}
+html body #featureView #selectionSummary .range-change{border-radius:5px;padding:3px 8px;font-weight:740;white-space:nowrap}
+html body #featureView #selectionSummary .range-change i{font-size:10px;font-style:normal}
+html body #featureView #selectionSummary .range-change.up{background:var(--positive-bg)!important;color:var(--positive)!important}
+html body #featureView #selectionSummary .range-change.down{background:var(--ws-loss-bg)!important;color:var(--negative)!important}
+html body #featureView #selectionSummary .range-change.flat{background:var(--subtle)!important;color:var(--text)!important}
+html body .ws-inspector .ws-inspector-heading,html body .ws-inspector .ws-inspector-tabs button,html body .ws-panel-intro strong{font-size:14px!important}
+html body .ws-inspector .ws-inspector-tabs button b{font-size:12px!important}
+html body .ws-inspector .ws-inspector-tabs button .material-symbols-rounded{font-size:17px!important}
+html body .ws-inspector .ws-panel-intro :is(small,button),html body .ws-inspector [data-ws-pane=colors] h4{font-size:12px!important}
+html body .ws-inspector .ws-panel-intro small{line-height:1.5;color:var(--secondary)!important}
+html body #featureView.workspace-analysis .tool-setting-row button{border-color:transparent!important;position:relative;padding:8px 9px!important;min-height:40px!important;color:var(--secondary)!important}
+html body #featureView.workspace-analysis .tool-setting-row button.enabled{background:var(--blue-50)!important;border-color:var(--ws-selected-edge)!important;color:var(--ws-link)!important}
+html body #featureView.workspace-analysis .tool-setting-row button:hover{border-color:var(--ws-link)!important}
+html body #featureView.workspace-analysis .tool-setting-row button strong{font-size:max(14px,calc(var(--reading-size,18px)*.76))!important;color:inherit!important}
+html body #featureView.workspace-analysis .tool-setting-row button small{font-size:max(13px,calc(var(--reading-size,18px)*.7))!important}
+.ws-line-key{width:20px;flex-shrink:0;margin-left:auto;display:block;border-top:3px solid var(--swatch);border-radius:2px}
+.ws-line-key[data-line=bollinger]{border-top-style:dashed}
+.ws-line-key[data-line=volume]{border-width:6px}
+button[aria-pressed=false] .ws-line-key{visibility:hidden}
+html body #featureView .ws-inspector :is(.ws-color-row,.candle-color-settings>label){font-size:14px!important}
+html body #featureView .ws-inspector :is(.reading-summary p,.reading-metrics p,.analysis-details p,.tool-interpretation p,.tool-summary p){font-size:max(14px,calc(var(--reading-size,18px)*.83))!important;line-height:1.65!important}
+html body .ws-no-data :is(.data-badge,#liveStatus strong,#fetchedAt){color:var(--warning)!important}
+html body .ws-no-data :is(.data-badge,#liveStatus strong){background:var(--warning-bg)!important;font-weight:720;border-radius:5px;padding:3px 7px}
+html body .ws-no-data :is(.status-dot,.market-times i){background:var(--warning)!important}
+html body .ws-no-data .market-main *,html body .ws-no-data .market-main{color:var(--secondary)!important}
+html body .ws-no-data :is(.sparkline,.tags){visibility:hidden}
+html body #featureView #tradeBasisTag.error,html body #featureView #tradeBasisTag.failed,html body #featureView .error-state{color:var(--negative)!important;background:var(--ws-loss-bg)!important}
+html body #featureView .ws-mobile-switch [aria-pressed=true]{color:var(--ws-link)!important;box-shadow:inset 0 -3px var(--ws-link)}
+@media (forced-colors:active){
+ html body #featureView .tool-setting-row button.enabled,.workspace-tabs>button.active{outline:2px solid Highlight;outline-offset:-2px}
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>로그인 · 투자 길잡이</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./signup.css" />
+  </head>
+  <body class="login-page">
+    <main class="login-card" aria-labelledby="loginTitle">
+      <a class="login-brand" href="/"><span>투자 길잡이</span></a>
+      <div class="page-language" role="group" aria-label="언어 선택 (Language)"><button type="button" data-language-choice="ko" lang="ko">한국어</button><button type="button" data-language-choice="en" lang="en">EN</button></div>
+      <span class="section-kicker">내 투자를 이해하는 첫걸음</span>
+      <h1 id="loginTitle">로그인</h1>
+      <p id="loginDescription">가입한 Google 계정으로 로그인하세요.</p>
+      <section id="consentPanel" hidden aria-label="가입 약관 동의">
+        <div id="consentSteps" class="signup-steps"><strong>01 약관 동의</strong><span>→ 02 Google 인증</span></div>
+        <div id="termsPreview" class="signup-terms" tabindex="0" aria-label="서비스 이용약관"></div>
+        <label class="signup-all"><input id="allRequired" type="checkbox">필수 항목에 모두 동의합니다</label>
+        <div class="signup-checks">
+          <div><label><input id="adultConsent" class="required-consent" type="checkbox"><span><b>[필수]</b> 만 19세 이상입니다</span></label></div>
+          <div><label><input id="termsConsent" class="required-consent" type="checkbox"><span><b>[필수]</b> 서비스 이용약관 동의</span></label><a href="/policies.html#terms" target="_blank" rel="noopener">전문 보기</a></div>
+          <div><label><input id="privacyConsent" class="required-consent" type="checkbox"><span><b>[필수]</b> 개인정보 수집·이용 동의</span></label><a href="/policies.html#privacy" target="_blank" rel="noopener">전문 보기</a></div>
+          <div><label><input id="transferConsent" class="required-consent" type="checkbox"><span><b>[필수]</b> 일본 서버의 국외 처리 동의</span></label><a href="/policies.html#transfer" target="_blank" rel="noopener">자세히</a></div>
+          <div><label><input id="usageConsent" type="checkbox"><span>[선택] 기능 이용 통계 수집 동의</span></label><a href="/policies.html#privacy" target="_blank" rel="noopener">자세히</a></div>
+        </div>
+        <div class="signup-disclosure"><p><strong>필수 수집 항목</strong> 아이디 또는 이메일·계정 식별자·가입 및 로그인 시각·동의 기록. 아이디 가입의 비밀번호는 인증 처리에 사용합니다. 저장을 선택한 관심종목·분석·포트폴리오 등도 계정에 보관합니다.</p><p><strong>목적·기간</strong> 계정 인증·자료 저장 및 복원·동의 확인. 회원 탈퇴 또는 처리 목적 종료 시까지 보유합니다.</p><p><strong>동의 거부</strong> 필수 동의를 거부하면 가입·계정 저장은 제한되지만 기존 분석은 둘러볼 수 있습니다. 선택 동의는 가입에 영향을 주지 않습니다.</p><p><strong>해외 처리</strong> 인증 및 회원 자료는 일본 도쿄 Oracle 서버에서 처리되며 DB 리전은 서울입니다. 운영자는 서비스 운영·문의 및 장애 대응을 위해 회원 자료를 조회할 수 있습니다.</p></div>
+        <button class="signup-primary" id="continueSignup" type="button" disabled>동의하고 계속</button>
+        <p id="consentHint" class="signup-hint">필수 항목에 동의하면 가입 방식을 선택합니다.</p>
+        <button class="signup-back" id="cancelSignup" type="button">← 로그인으로 돌아가기</button>
+      </section>
+      <section id="authPanel" aria-label="계정 인증">
+        <div id="authSteps" class="signup-steps"></div>
+        <div class="auth-method-switch" role="group" aria-label="로그인 방식"><button id="choosePassword" type="button" aria-pressed="true">아이디·비밀번호</button><button id="chooseGoogle" type="button" aria-pressed="false">Google 계정</button></div>
+        <form id="emailLoginForm" class="email-login-form">
+          <label for="loginIdentifier">아이디<input id="loginIdentifier" name="identifier" autocomplete="username" placeholder="예: test1" maxlength="24" required></label>
+          <label for="loginPassword">비밀번호<input id="loginPassword" name="password" type="password" autocomplete="current-password" maxlength="256" required></label>
+          <label id="passwordConfirmLabel" hidden>비밀번호 확인<input id="signupPasswordConfirm" aria-describedby="passwordHint" type="password" autocomplete="new-password" maxlength="128"></label>
+          <small role="status" id="passwordHint"></small>
+          <label class="email-password-visibility"><input id="showLoginPassword" type="checkbox">비밀번호 표시</label>
+          <button id="emailLoginSubmit" class="signup-primary" type="submit" disabled>아이디로 로그인</button>
+        </form>
+        <p id="emailLoginHint" class="email-account-hint">아이디·비밀번호로 가입하거나 로그인할 수 있습니다.</p>
+
+        <div id="googleLoginButton" class="google-login-button"></div>
+        <p id="authNote" class="signup-hint"></p>
+        <button class="signup-back" id="backFromAuth" type="button" hidden>← 약관 동의로 돌아가기</button>
+      </section>
+      <div id="authNavigation">
+        <p id="signupPrompt" class="signup-divider">아직 계정이 없으신가요?</p>
+        <button class="signup-back" id="startSignup" type="button" disabled>회원가입</button>
+        <p id="loginPrompt" class="signup-divider" hidden>이미 회원이신가요?</p>
+        <button class="signup-back" id="startLogin" type="button" disabled hidden>로그인</button>
+      </div>
+      <p id="loginStatus" class="login-status" role="status" aria-live="polite">로그인 설정을 확인하고 있습니다.</p>
+      <div id="accountInfo" hidden><strong id="accountName"></strong><p id="accountEmail"></p><button id="logoutButton" class="secondary-button" type="button">로그아웃</button></div>
+      <button id="retryLogin" class="secondary-button" type="button" hidden>다시 시도</button>
+      <a class="login-continue" href="/">분석 화면으로 이동 →</a>
+      <p class="login-note"><span id="accountNote">가입한 계정으로 저장한 자료를 이어서 이용하세요.</span><br><a href="/policies.html#terms">이용약관</a> · <a href="/policies.html#privacy">개인정보 처리방침</a></p>
+    </main>
+    <script src="./i18n.js" type="module"></script>
+    <script src="./login.js" type="module"></script>
+    <link rel="stylesheet" href="/email-login.css">
+  </body>
+</html>

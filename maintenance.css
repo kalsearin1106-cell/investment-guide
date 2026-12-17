@@ -1,0 +1,6 @@
+.maintenance-dialog{width:min(440px,calc(100vw - 32px));border:1px solid var(--border);border-radius:18px;padding:30px;box-shadow:0 24px 80px #08152540;color:var(--text);background:var(--surface,#fff)}
+.maintenance-dialog::backdrop{background:#081525a8;backdrop-filter:blur(3px)}
+.maintenance-dialog h2{margin:7px 0 10px;font-size:24px}
+.maintenance-dialog p{margin:0;color:var(--secondary);line-height:1.75}
+.maintenance-dialog button{display:block;width:100%;margin-top:22px;min-height:44px;border:0;border-radius:9px;background:var(--blue);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.maintenance-dialog button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}

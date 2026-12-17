@@ -1,0 +1,11 @@
+.topbar-lang{display:flex;flex:none;height:44px;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface)}
+.topbar-lang button{font:inherit;font-size:14px;border:0;padding:0 12px;min-width:48px;background:var(--surface);color:var(--text);cursor:pointer}
+.topbar-lang button[aria-pressed=true]{background:var(--text);color:var(--surface);font-weight:700}
+.topbar-account{display:flex;flex:none;align-items:center;gap:8px}
+.topbar-account a{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;text-decoration:none;box-sizing:border-box}
+.topbar-login,.topbar-mypage{color:var(--text);background:var(--surface);border:1px solid var(--border)}
+.topbar-signup{color:#fff;background:var(--blue);font-weight:700}
+.topbar-mypage .material-symbols-rounded{font-size:20px}
+.topbar-account a:focus-visible,.topbar-lang button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:767px){.topbar-lang button{padding:0 8px;min-width:40px}.topbar-account a{padding:0 12px}.topbar-account .topbar-signup{display:none}.topbar-account .topbar-mypage span:not(.material-symbols-rounded){display:none}.topbar-account .topbar-mypage{padding:0;width:44px;justify-content:center}}
+@media(max-width:480px){.home-layout .topbar h1{display:none}.topbar-account-actions .layout-header-switch{display:none!important}.topbar-account-actions{margin-left:auto}}

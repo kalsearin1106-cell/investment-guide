@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>기업 리포트 · 투자 길잡이</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/theme.css">
+<link rel="stylesheet" href="/company-report.css">
+<link rel="stylesheet" href="/report-figures.css">
+<script src="/theme.js"></script>
+</head>
+<body class="cr-page">
+<header class="cr-top">
+  <a class="cr-brand" href="/">투자 길잡이</a>
+  <span id="exampleBadge" class="cr-badge" hidden></span>
+  <div class="cr-top-actions">
+    <div class="cr-lang" role="group" aria-label="언어 선택 (Language)"><button type="button" data-lang="ko" lang="ko">한국어</button><button type="button" data-lang="en" lang="en">EN</button></div>
+    <button id="themeToggle" class="cr-icon" type="button" role="switch" aria-checked="false" aria-label="다크 모드"><span aria-hidden="true">◐</span></button>
+    <a class="cr-icon cr-account" href="/#mypage" data-i18n="mypage">마이페이지</a>
+  </div>
+</header>
+
+<main class="cr-main">
+  <div class="cr-crumbs"><nav aria-label="위치"><span class="cr-for-new" data-i18n="crumbs">기본 분석 › 기업 리포트 › 새로 만들기</span><span class="cr-for-doc" data-i18n="crumbsLib">기본 분석 › 기업 리포트 › 내 보관함</span></nav><span id="roleChip" class="data-badge"></span></div>
+  <div class="cr-heading">
+    <div>
+      <h1><span data-i18n="title">새 기업 리포트</span> <small data-i18n="titleNote">기업을 검색해 고르거나, 종목 화면에서 바로 시작할 수 있어요</small></h1>
+      <p data-i18n="lead">공시·재무제표를 근거 장부로 정리하고, 장부를 인용해 쓰는 리포트입니다. 투자 의견·목표주가는 없습니다.</p>
+      <p id="koreanOnly" class="cr-note" hidden>The report body is written in Korean only. Screens and buttons follow your language choice.</p>
+    </div>
+    <button id="openLibrary" class="secondary-button" type="button" data-i18n="library">내 보관함</button>
+  </div>
+  <div class="cr-basis" role="note">
+    <strong><span class="cr-dot" aria-hidden="true"></span><span data-i18n="basis">자료 기준</span></strong>
+    <span><span data-i18n="basisReport">기준 공시</span> <b id="basisReport">[최신 정기보고서] · [접수번호]</b></span>
+    <span><span data-i18n="fetchedAt">받은 시각</span> <b>[시각] KST</b></span>
+    <span><b id="skillLabel"></b></span>
+  </div>
+  <p id="pageStatus" class="cr-status" role="status" aria-live="polite"></p>
+
+  <div class="cr-grid">
+    <div class="cr-col">
+      <section class="card cr-step" id="step1" aria-labelledby="h1s">
+        <h2 id="h1s"><span class="cr-num">01</span> · <span data-i18n="s1">기업 선택</span></h2>
+        <label for="query" class="cr-label" data-i18n="search">기업 검색</label>
+        <div class="cr-search">
+          <select id="reportSearchMarket" aria-label="검색 범위"><option value="ALL" data-i18n="all">통합검색 · 한국</option><optgroup label="시장별 검색"><option value="KOSPI">KOSPI</option><option value="KOSDAQ">KOSDAQ</option></optgroup></select>
+          <input id="query" type="search" autocomplete="off" maxlength="40" aria-controls="results" placeholder="기업명 또는 종목코드">
+        </div>
+        <div id="results" class="cr-results" role="list" aria-label="검색 결과"></div>
+        <p id="recent" class="cr-hint"></p>
+        <div id="selected" class="cr-selected" hidden></div>
+      </section>
+
+      <section class="card cr-step" id="step2" aria-labelledby="h2s" hidden>
+        <h2 id="h2s"><span class="cr-num">02</span> · <span data-i18n="s2">연결 방식 선택</span></h2>
+        <div class="cr-modes" role="radiogroup" aria-labelledby="h2s">
+          <label class="cr-mode"><input type="radio" name="mode" value="site"><span><strong data-i18n="siteMode">사이트에서 제공하는 API 사용하기</strong><small id="siteQuota"></small>
+            <ul><li data-i18n="site1">결과는 내 보관함에 저장</li><li data-i18n="site2">같은 공시로 만든 리포트가 있으면 바로 열람 (횟수 차감 없음)</li><li data-i18n="site3">운영 키로 서버에서 생성 · 서버 재시작에도 이어서</li></ul></span></label>
+          <label class="cr-mode"><input type="radio" name="mode" value="own"><span><strong data-i18n="ownMode">내 API 연결하기</strong><small data-i18n="ownNote">Claude·GPT·Gemini 중 선택 · 비용은 본인 계정에 청구</small>
+            <ul><li data-i18n="own1">키는 저장하지 않음 · 서버로 보내지 않음</li><li data-i18n="own2">결과도 저장하지 않음 · 내려받기로만 보관</li><li data-i18n="own3">이 브라우저에서 생성 · 탭을 닫으면 중단</li></ul></span></label>
+        </div>
+        <div id="ownPanel" class="cr-own" hidden>
+          <div class="cr-security">
+            <strong data-i18n="secTitle">입력한 API 키는 저장하지 않습니다</strong>
+            <p data-i18n="sec1">키는 이 브라우저 탭의 메모리에만 잠시 있다가, 탭을 닫거나 새로고침하거나 30분 동안 쓰지 않으면 지워집니다. 투자 길잡이 서버로는 전송되지 않고 선택한 AI 서비스(Anthropic·OpenAI·Google 등)로만 직접 전달되며, 운영자도 볼 수 없습니다.</p>
+            <p class="cr-hint" data-i18n="sec2">사용 요금은 키 주인의 AI 서비스 계정에 청구됩니다. 공용 PC에서는 사용 후 "지금 지우기"를 눌러 주세요. 브라우저의 비밀번호 저장 제안은 거절하는 것을 권합니다. 키가 노출됐다고 생각되면 해당 AI 서비스의 콘솔에서 바로 폐기하세요.</p>
+          </div>
+          <div class="cr-row">
+            <label><span data-i18n="service">AI 서비스</span><select id="service"></select></label>
+            <label><span data-i18n="model">모델</span><select id="model" disabled><option value="" data-i18n="modelAfter">[모델 목록 · 키 확인 후 표시]</option></select></label>
+          </div>
+          <!-- Not inside a form, so the browser does not offer to save it as a password. -->
+          <label class="cr-key"><span data-i18n="apiKey">API 키</span><input id="apiKey" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" data-1p-ignore data-lpignore="true" maxlength="300"></label>
+          <div class="cr-key-actions"><button id="checkKey" class="primary-button" type="button" data-i18n="checkKey">키 확인</button><button id="clearKey" class="secondary-button" type="button" data-i18n="clearKey">지금 지우기</button></div>
+          <p id="keyStatus" class="cr-hint" role="status" aria-live="polite"></p>
+          <p id="ownPending" class="cr-pending" data-i18n="ownPending" hidden>내 API 연결은 준비 중입니다. 서비스별 연결 방식을 확인한 뒤 열립니다.</p>
+        </div>
+        <button id="toStep3" class="primary-button" type="button" disabled data-i18n="next">다음</button>
+      </section>
+
+      <section class="card cr-step" id="step3" aria-labelledby="h3s" hidden>
+        <h2 id="h3s"><span class="cr-num">03</span> · <span data-i18n="s3">리포트 설정</span></h2>
+        <div class="cr-row cr-row-3">
+          <label><span data-i18n="purpose">목적</span><select id="purpose"><option value="overview" data-i18n="purposeOverview">기업 이해용 개요</option></select></label>
+          <label><span data-i18n="length">분량</span><select id="length"><option value="8-12">8–12쪽</option><option value="4-6">4–6쪽</option></select></label>
+          <label><span data-i18n="review">진행 방식</span><select id="review"><option value="staged" data-i18n="staged">단계 검토 (확인 1·2에서 멈춤)</option><option value="direct" data-i18n="direct">바로 초안</option></select></label>
+        </div>
+        <div class="cr-row"><label><span data-i18n="language">언어</span><select id="language"><option value="ko">한국어</option><option value="en" disabled data-i18n="englishLater">English (준비 중)</option></select></label></div>
+        <fieldset class="cr-chapters"><legend data-i18n="chapters">포함할 장 · 순서는 고정</legend><div id="chapterList"></div></fieldset>
+        <button id="toStep4" class="primary-button" type="button" data-i18n="next">다음</button>
+      </section>
+
+      <section class="card cr-step" id="step4" aria-labelledby="h4s" hidden>
+        <h2 id="h4s"><span class="cr-num">04</span> · <span data-i18n="s4">비용 확인 후 시작</span> <span id="costTag" class="step-pill"></span></h2>
+        <div class="cr-tiles">
+          <div><small data-i18n="estimate">예상 비용 (장 수 + 전체 점검)</small><strong id="estimate">약 [금액]</strong></div>
+          <div><small data-i18n="cap">이번 생성 상한 (넘으면 멈춤)</small><input id="cap" value="[금액]" readonly aria-readonly="true"></div>
+          <div><small data-i18n="left">이번 달 남은 생성</small><strong id="left">[N] / [N]</strong></div>
+        </div>
+        <p id="usageNote" class="cr-usage" role="status" hidden></p>
+        <div class="easy-card cr-easy"><p><strong data-i18n="easy">쉽게 말하면</strong> <span id="easyText"></span></p></div>
+        <div class="cr-actions"><button id="cancel" class="secondary-button" type="button" data-i18n="cancel">취소</button><button id="start" class="primary-button" type="button" data-i18n="start">리포트 만들기 시작 →</button></div>
+        <p id="startStatus" class="cr-status" role="status" aria-live="polite"></p>
+      </section>
+    </div>
+
+    <aside class="cr-side">
+      <section class="card"><h2 data-i18n="existing">이미 만들어진 리포트</h2><p id="existingNone" class="cr-hint" data-i18n="existingNone">기업을 고르면 같은 공시로 만든 리포트가 있는지 보여 드려요.</p><div id="existing" aria-live="polite"></div></section>
+      <section class="card"><h2 data-i18n="compare">두 방식 비교</h2>
+        <div class="cr-table"><table><thead><tr><th></th><th data-i18n="siteShort">사이트 제공</th><th data-i18n="ownShort">내 API</th></tr></thead><tbody>
+          <tr><th scope="row" data-i18n="cmpCost">비용</th><td id="cmpSiteCost" data-i18n="cmpSiteCost">무료 · 월 2건</td><td data-i18n="cmpOwnCost">본인 청구</td></tr>
+          <tr><th scope="row" data-i18n="cmpKey">키</th><td data-i18n="cmpSiteKey">운영 키</td><td data-i18n="cmpOwnKey">탭 메모리만</td></tr>
+          <tr><th scope="row" data-i18n="cmpResult">결과</th><td data-i18n="cmpSiteResult">보관함 저장</td><td data-i18n="cmpOwnResult">내려받기만</td></tr>
+          <tr><th scope="row" data-i18n="cmpRun">실행</th><td data-i18n="cmpSiteRun">서버</td><td data-i18n="cmpOwnRun">이 브라우저</td></tr>
+        </tbody></table></div>
+      </section>
+    </aside>
+  </div>
+
+  <!-- Generation progress: stage track, confirmation 1 / 2, failed chapters -->
+  <section id="progressView" class="cr-progress" aria-labelledby="progTitle">
+    <div class="card">
+      <div class="cr-side-head"><h2 id="progTitle"></h2><span class="cr-prog-actions"><span id="progStatus" class="cr-chip"></span><button id="cancelJob" class="secondary-button" type="button" data-i18n="cancelJob">만들기 취소</button></span></div>
+      <ol id="stageTrack" class="cr-stages"></ol>
+      <progress id="progBar" max="100" value="0" aria-labelledby="progTitle"></progress>
+      <ul id="chapterProgress" class="cr-chapter-progress"></ul>
+      <p id="progError" class="cr-status" role="status" aria-live="polite"></p>
+    </div>
+    <div id="confirmPanel" class="card" hidden></div>
+  </section>
+
+  <!-- Library + document view -->
+  <section id="docView" class="cr-doc" aria-label="내 보관함">
+    <aside class="card cr-doc-left">
+      <div class="cr-side-head"><h2 data-i18n="library">내 보관함</h2><button id="newReport" class="secondary-button" type="button" data-i18n="newReport">새 리포트</button></div>
+      <div id="libraryList" class="cr-lib"></div>
+      <h3 class="cr-toc-title" data-i18n="toc">목차</h3>
+      <ol id="toc" class="cr-toc"></ol>
+    </aside>
+    <article id="docBody" class="card cr-doc-body" tabindex="-1"></article>
+    <aside class="cr-doc-right">
+      <section id="reportSide" class="card"></section>
+      <section class="card"><h2 data-i18n="evidence">근거 보기</h2><div id="factPanel" aria-live="polite"></div></section>
+    </aside>
+  </section>
+</main>
+<script type="module" src="/company-report.js"></script>
+</body>
+</html>

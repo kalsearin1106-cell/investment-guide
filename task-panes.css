@@ -1,0 +1,162 @@
+/* One fixed task header and one scroll area. The period and chart panes
+   share their original data and controls with the setup pane. */
+html body #featureView[data-focus-kind][data-task-pane]:not([hidden]){
+ display:flex!important;flex-direction:column!important;overflow:hidden!important;
+ gap:8px!important;scrollbar-gutter:auto;padding-bottom:4px!important;min-width:0;
+ --task-size:clamp(14px,calc(var(--reading-size,18px) - 3px),21px)
+}
+html body #featureView[data-task-pane]>.focus-page-head{
+ display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:7px 12px;
+ position:static!important;flex:none;padding:0!important;margin:0!important;min-width:0;background:transparent!important;border:0!important
+}
+html body #featureView[data-task-pane]>.focus-page-head>div:first-child{display:flex;align-items:center;gap:14px;min-width:0}
+html body #featureView[data-task-pane]>.focus-page-head h2{font-size:20px!important;font-weight:750;margin:0;white-space:nowrap}
+html body #featureView[data-task-pane]>.focus-page-head p{font-size:14px!important;color:var(--secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:0!important}
+html body #featureView[data-task-pane] .focus-page-head nav{display:flex;width:auto;gap:5px;flex-wrap:nowrap}
+.task-rail{grid-column:1/-1;overflow:auto;min-width:0}
+.task-panes{display:flex;align-items:center;gap:4px;min-width:max-content}
+html body #featureView[data-task-pane] :is(.focus-page-head,.task-run,.task-save) button{
+ min-height:34px!important;height:auto!important;width:auto!important;flex:none!important;font-size:14px!important;white-space:nowrap;line-height:1.4!important;padding:6px 11px!important;border-radius:7px
+}
+html body #featureView[data-task-pane] .task-panes button{border:1px solid transparent;background:transparent;color:var(--secondary);font-weight:570}
+html body #featureView[data-task-pane] .task-panes button[aria-pressed=true]{border-color:var(--ws-selected-edge);background:var(--surface);color:var(--ws-link);font-weight:750;box-shadow:inset 0 -3px var(--ws-link)}
+html body #featureView[data-task-pane] .task-panes button:hover{background:var(--blue-50)}
+html body #featureView[data-task-pane] :is(.task-run,.task-save){
+ display:flex!important;flex-direction:row;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:nowrap;
+ margin:0!important;min-height:42px!important;padding:4px 0!important;width:100%;background:var(--ws-bg);flex:none;
+ overflow-x:auto;position:sticky;top:0;z-index:5
+}
+html body #featureView[data-task-pane] .task-run #btProgress{order:-1;margin-right:auto;overflow:hidden;font-size:13px!important;line-height:1.35;color:var(--secondary);white-space:normal}
+html body #featureView[data-task-pane] :is(.task-save,.task-run) button[hidden],
+html body #featureView[data-task-pane] .focus-page-head nav button[aria-current=true],
+html body #featureView[data-task-pane][data-focus-view=results] :is(.task-run,.pattern-easy-workspace),
+html body #featureView[data-task-pane][data-focus-view=search] :is(.task-save,#btOutput,.results-card),
+html body #featureView[data-task-pane]>.feature-header{display:none!important}
+html body #featureView[data-task-pane]>.btv,
+html body #featureView[data-task-pane][data-focus-view=search]>.pattern-easy-workspace,
+html body #featureView[data-task-pane][data-focus-view=results]>.results-card{
+ display:flex!important;flex-direction:column;align-items:stretch;min-height:0!important;min-width:0;width:100%!important;flex:1 1 0;gap:5px!important;padding:0!important;overflow:auto!important;margin:0!important;position:relative;border:0;box-shadow:none;background:transparent
+}
+html body #featureView[data-task-pane] :is(.btv-settings,.btv-reference,.pattern-search-controls,.pattern-reference){flex-shrink:0;position:static!important;max-height:none!important;width:100%!important;margin:0!important;padding:14px!important;min-height:0!important}
+html body #featureView[data-task-pane][data-focus-view=search][data-task-pane=setup] :is(.pattern-reference,.btv-reference),
+html body #featureView[data-task-pane][data-focus-view=search]:not([data-task-pane=setup]) :is(.pattern-search-controls,.btv-settings),
+html body #featureView[data-task-pane=period] :is(#referencePreview,#btReference,.easy-feature-explanations,.easy-reference-summary),
+html body #featureView[data-task-pane=source] :is(.pattern-period-controls,.btv-reference>div:first-child,.pattern-reference>.section-heading){display:none!important}
+html body #featureView[data-task-pane=period] .btv-reference,
+html body #featureView[data-task-pane=source] .btv-reference{display:block!important}
+html body #featureView[data-task-pane] :is(.pattern-period-controls,.btv-reference,.btv-settings,.pattern-search-controls,.pattern-reference) :is(p,small,label){
+ font-size:var(--task-size)!important;line-height:1.44!important
+}
+html body #featureView[data-task-pane] :is(.pattern-period-controls,.btv-reference,.btv-settings,.pattern-search-controls) p{margin:4px 0!important}
+html body #featureView[data-task-pane] :is(.pattern-reference,.pattern-search-controls,.btv-settings,.btv-reference) h3{font-size:18px!important;margin:0 0 5px!important}
+html body #featureView[data-task-pane] :is(.pattern-theme-settings,.pattern-presets,.pattern-minimum,.easy-ratio-card,.btv-help,.btv-cost,.btv-composition,.btv-inputs){margin-block:8px!important;padding-block:8px!important}
+html body #featureView[data-task-pane] :is(.btv-settings,.btv-reference,.pattern-reference,.pattern-search-controls) :is(button,select,input:not([type=range],[type=checkbox])){min-height:36px!important;line-height:1.4!important;font-size:var(--task-size)!important;padding:6px 9px!important}
+html body #featureView[data-task-pane] :is(#patternResults,.btv-previous,.btv-loading){flex:none;min-width:0;width:100%;max-width:100%;margin:0!important}
+html body #featureView[data-task-pane] :is(#btOutput,#patternResults)>.task-save{padding-bottom:6px!important}
+html body #featureView[data-task-pane][data-focus-view=results] #btOutput{display:block!important;min-width:0;flex:none}
+html body #featureView[data-task-pane][data-focus-view=results] #btOutput>:not(.task-save){margin-block:0 8px!important;width:100%!important;max-width:100%!important;position:static!important;min-height:0!important}
+html body #featureView[data-task-pane]:not([data-task-pane=overview]) #btOutput>:is(.btv-summary-grid,.btv-empty-details,.empty-state),
+html body #featureView[data-task-pane]:not([data-task-pane=cases]) #btOutput>:is(.btv-case-heading,#btCases),
+html body #featureView[data-task-pane]:not([data-task-pane=compare]) #btOutput>.btv-detail,
+html body #featureView[data-task-pane]:not([data-task-pane=basis]) #btOutput>.btv-meta,
+html body #featureView[data-task-pane]:not([data-task-pane=basis]) #patternResults>:is(.workbench-info,.focus-run-details),
+html body #featureView[data-task-pane=basis] #patternResults>.pattern-workbench,
+html body #featureView[data-task-pane=progress] #btOutput{display:none!important}
+html body #featureView[data-task-pane] #btOutput>.btv-summary{padding:10px 14px!important}
+html body #featureView[data-task-pane] .btv-summary-top h3{font-size:16px!important}
+html body #featureView[data-task-pane] :is(.btv-summary-options,.btv-summary-basis,.btv-summary-insight){margin:3px 0!important}
+html body #featureView[data-task-pane] :is(.btv-meta,.workbench-info,.focus-run-details){background:var(--surface);padding:14px!important;border:1px solid var(--border);border-radius:10px;margin-top:8px!important;line-height:1.55}
+html body #featureView[data-task-pane] #btCases{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))!important;max-height:none!important;overflow:visible!important;gap:9px}
+html body #featureView[data-task-pane=cases] #btCases .btv-case{height:auto!important;min-height:0!important;text-align:left;padding:12px!important}
+html body #featureView[data-task-pane=cases] #btCases .btv-more{grid-column:1/-1}
+html body #featureView[data-task-pane] :is(.btv-summary-grid,.pattern-candidate-detail,.btv-detail,.btv-case-heading){min-width:0!important;max-height:none!important}
+html body #featureView[data-task-pane] .focus-pattern-summary{background:var(--surface);border-radius:10px;margin:0 0 7px}
+html body #featureView[data-task-pane=compare] #patternResults>.pattern-workbench:not(.pattern-workbench-focus){
+ height:max(315px,calc(100dvh - 460px))!important;min-height:0!important;align-items:stretch!important
+}
+html body #featureView[data-task-pane=compare] #patternResults>.pattern-workbench:not(.pattern-workbench-focus)>:is(.pattern-candidate-list,.pattern-candidate-detail){
+ height:100%!important;max-height:100%!important;min-height:0!important;position:static!important
+}
+html body #featureView[data-task-pane=compare] .workbench-detail-scroll{min-height:0!important;overflow:auto!important}
+@media(min-width:980px){
+ html body #featureView[data-task-pane=setup] .pattern-search-controls{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:6px 18px!important;align-items:start}
+ html body #featureView[data-task-pane=setup] .pattern-search-controls>*{grid-column:2}
+ html body #featureView[data-task-pane=setup] .pattern-search-controls>:is(#easySettingsTitle,#easySettingsDescription){grid-column:1/-1}
+ html body #featureView[data-task-pane=setup] .pattern-search-controls>.pattern-theme-settings{grid-column:1;grid-row:3/5}
+ html body #featureView[data-task-pane=setup] .pattern-search-controls>.pattern-minimum{grid-column:1;grid-row:5/8}
+ html body #featureView[data-task-pane=setup] .pattern-search-controls>.pattern-presets{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:6px!important}
+ html body #featureView[data-task-pane=setup] .pattern-presets .easy-purpose{min-height:74px!important;height:auto!important}
+ html body #featureView[data-task-pane=setup] .btv-summary-grid,html body #featureView[data-task-pane=overview] #btOutput>.btv-summary-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ html body #featureView[data-task-pane] .btv-reference>div:first-child{display:flex;flex-wrap:wrap;align-items:center;gap:5px 16px}
+ html body #featureView[data-task-pane] .btv-reference>div:first-child :is(p,small){max-width:100%}
+}
+@media(max-width:820px),(max-height:510px){
+ html body #featureView[data-task-pane]>.focus-page-head{gap:4px}
+ html body #featureView[data-task-pane]>.focus-page-head>div:first-child{display:block}
+ html body #featureView[data-task-pane]>.focus-page-head h2{font-size:16px!important}
+ html body #featureView[data-task-pane]>.focus-page-head p{font-size:12px!important}
+ html body #featureView[data-task-pane] :is(.focus-page-head,.task-save,.task-run) button{min-height:33px!important;font-size:12px!important;padding:5px 7px!important}
+ html body #featureView[data-task-pane] :is(.task-save,.task-run){justify-content:flex-start!important;min-height:40px!important}
+ html body #featureView[data-task-pane] #btProgress{display:none}
+ html body #featureView[data-task-pane] :is(.task-save,.task-run) .material-symbols-rounded{display:none}
+ html body #featureView[data-task-pane=compare] #patternResults>.pattern-workbench:not(.pattern-workbench-focus){height:auto!important}
+ html body #featureView[data-task-pane=compare] #patternResults>.pattern-workbench:not(.pattern-workbench-focus)>.pattern-candidate-detail{height:auto!important}
+}
+@media(max-height:510px){
+ html body #featureView[data-task-pane]>.focus-page-head>div:first-child{display:flex}
+ html body #featureView[data-task-pane]>.focus-page-head h2{font-size:14px!important}
+ html body #featureView[data-task-pane]>.focus-page-head{grid-template-columns:minmax(0,1fr) auto auto}
+ html body #featureView[data-task-pane] .task-rail{grid-column:2;grid-row:1}
+ html body #featureView[data-task-pane]>.focus-page-head nav{grid-column:3;grid-row:1}
+}
+
+/* Leave chart space when reviewing one case. Summary controls remain available under Overview. */
+html body #featureView[data-focus-view=results][data-task-pane]:not([data-task-pane=overview]) #btOutput>.btv-summary{display:none!important}
+html body #featureView[data-task-pane] .btv-case-heading{margin:0!important;padding:5px!important}
+html body #featureView[data-task-pane] .btv-case-heading p{font-size:13px!important;margin:3px 0}
+html body #featureView[data-task-pane=cases] #btCases .btv-case :is(small,span){font-size:13px!important;line-height:1.36!important;margin:2px 0!important}
+html body #featureView[data-task-pane=overview] .btv-summary-grid>section{padding:12px 15px!important}
+html body #featureView[data-task-pane=overview] .btv-summary-grid h3{font-size:17px!important;margin:0!important}
+html body #featureView[data-task-pane=overview] .btv-summary-grid p{margin:4px 0!important;line-height:1.45!important}
+html body #featureView[data-task-pane] .btv-summary-grid :is(.btv-summary-basis,.btv-summary-note){font-size:13px!important}
+html body #featureView[data-task-pane=compare] #patternResults>.pattern-workbench:not(.pattern-workbench-focus)>.pattern-candidate-detail{overflow:hidden!important}
+html body #featureView[data-task-pane=compare] #patternResults .pattern-workbench:not(.pattern-workbench-focus) .workbench-detail-scroll{flex:1 1 0!important;max-height:100%!important}
+html body #featureView[data-task-pane] .task-save:has(#savePatternJournal){gap:5px}
+html body #featureView[data-task-pane] :is(.task-save,.task-run) button{min-width:0!important}
+html body #featureView[data-task-pane] .task-save button:disabled{cursor:not-allowed}
+html body #featureView[data-task-pane] .btv-case-heading h3{font-size:16px!important}
+html body #featureView[data-task-pane=progress] .btv-loading{max-height:none!important}
+.archive-range{display:block;color:var(--secondary);font-size:13px!important;line-height:1.45}
+@media(max-width:820px),(max-height:510px){
+ html body #featureView[data-task-pane=compare] #patternResults .pattern-workbench:not(.pattern-workbench-focus) .workbench-detail-scroll{flex:0 0 auto!important;max-height:none!important}
+ html body #featureView[data-task-pane] .task-rail{scrollbar-width:thin}
+ html body #featureView[data-task-pane] .task-run #btProgress{display:block;order:1;font-size:12px!important;line-height:1.3;max-height:48px;overflow:auto}
+ html body #featureView[data-task-pane] .task-save button{padding-inline:6px!important}
+ html body #featureView[data-task-pane] :is(.focus-pattern-summary,.pattern-candidate-bar){margin-block:2px!important;padding:5px!important}
+}
+
+html body #featureView.trade-page .kpi-label .availability-badge.state-ready,
+html body #featureView.trade-page .availability-badge.state-ready{color:var(--positive)!important;background:var(--positive-bg)!important}
+html body #featureView.trade-page .availability-badge.state-missing{color:var(--warning)!important;background:var(--warning-bg)!important}
+
+html body #featureView[data-task-pane] .task-save .btv-stage-tabs{display:flex!important;flex:none;align-items:center;gap:4px;background:transparent;padding:0;margin:0 auto 0 0}
+html body #featureView[data-task-pane] .task-save .btv-stage-tabs button{color:var(--secondary);background:var(--surface);border:1px solid var(--ws-selected-edge);font-weight:600}
+html body #featureView[data-task-pane] .task-save .btv-stage-tabs button[aria-pressed=true]{color:var(--ws-link);box-shadow:inset 0 -3px var(--ws-link);font-weight:750}
+@media(max-width:760px){
+ html body #featureView[data-task-pane] .task-save:has(.btv-stage-tabs){flex-wrap:wrap;gap:4px}
+ html body #featureView[data-task-pane] .task-save .btv-stage-tabs{flex-basis:100%}
+}
+
+/* Keep the active memo form scrollable when the keyboard reduces the viewport. */
+html body #featureView[data-task-pane]:has(>#journalForm){overflow:auto!important;display:block!important}
+html body #featureView[data-task-pane] > #journalForm{display:grid!important;width:100%;max-width:750px;margin:0 auto 10px!important;grid-template-columns:minmax(0,1fr);gap:10px;padding:14px!important;box-sizing:border-box}
+html body #featureView[data-task-pane] > #journalForm :is(input,textarea){box-sizing:border-box;min-width:0;width:100%;font-size:16px!important}
+html body #featureView[data-task-pane] > #journalForm :is(h3,label,p){margin:0;min-width:0}
+html body #featureView[data-task-pane] > #journalForm p:empty{display:none}
+html body #featureView[data-task-pane] > #journalForm ~ *{display:none!important}
+html body #featureView[data-task-pane] > #journalForm .mypage-actions{display:flex;flex-wrap:wrap;gap:8px}
+@media (max-height:530px) and (min-width:640px){
+ html body #featureView[data-task-pane] > #journalForm{grid-template-columns:2fr 3fr;padding:8px 12px!important;gap:6px 14px}
+ html body #featureView[data-task-pane] > #journalForm :is(h3,p,.mypage-actions){grid-column:1/-1}
+ html body #featureView[data-task-pane] > #journalForm :is(textarea,input,button){min-height:38px!important;height:42px!important;padding:6px!important}
+}

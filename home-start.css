@@ -1,0 +1,22 @@
+.home-start{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:28px;display:flex;flex-direction:column;gap:20px;grid-column:1/-1;min-width:0}
+.home-start-head{display:flex;flex-direction:column;gap:6px}
+.home-start-head h2{margin:0;font-size:26px}
+.home-start-head p{margin:0;font-size:16px;color:var(--muted);line-height:1.6}
+.home-start-form{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch}
+.home-start-field{flex:1 1 320px;min-width:0;box-sizing:border-box;display:flex;align-items:center;gap:10px;border:2px solid var(--blue);border-radius:12px;padding:0 16px;min-height:52px;background:var(--surface);color:var(--blue)}
+.home-start-field select{flex:0 1 150px;width:150px;min-width:92px;max-width:40%;height:42px;border:0;border-radius:7px;padding:0 20px 0 2px;background:transparent;color:var(--text);font:inherit;font-size:15px;font-weight:600;cursor:pointer}
+.home-start-field select:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.home-start-divider{width:1px;height:28px;flex:none;background:var(--border-strong)}
+.home-start-field input{border:0;outline:0;flex:1;min-width:0;font:inherit;font-size:17px;background:transparent;color:var(--text)}
+.home-start-field:focus-within{box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.home-start-go{border:0;border-radius:12px;padding:0 24px;min-height:52px;background:var(--blue);color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.home-start-paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
+.home-start-path{display:flex;flex-direction:column;gap:8px;padding:20px;border:1px solid var(--border);border-radius:12px;background:var(--bg);color:var(--text);text-decoration:none}
+.home-start-path:hover{border-color:var(--blue)}
+.home-start-path small{font-size:13px;font-weight:700;color:var(--blue)}
+.home-start-path strong{font-size:18px}
+.home-start-path span{font-size:15px;line-height:1.6;color:var(--muted)}
+.home-start-status{min-height:0;margin:-14px 0 0;color:var(--negative);font-size:13px;line-height:1.5}
+.home-start-status:empty{display:none}
+.home-start-field:focus-within,.home-start-go:focus-visible,.home-start-path:focus-visible{outline-offset:2px}
+@media(max-width:767px){.home-start{padding:18px;gap:14px}.home-start-head h2{font-size:22px}.home-start-head p{font-size:15px}.home-start-field{flex-basis:100%;padding-inline:10px;gap:8px}.home-start-field select{flex-basis:118px;width:118px;font-size:13px}.home-start-go{width:100%}.home-start-path{padding:16px}.home-start-path strong{font-size:17px}}

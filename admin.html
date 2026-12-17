@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>운영 현황 · 투자 길잡이</title><link rel="icon" href="data:,"><link rel="stylesheet" href="/admin.css"></head>
+<body>
+<header><a class="brand" href="/">투자 길잡이</a><span class="operator-badge">운영자 전용</span><a class="back" href="/">앱으로 돌아가기 ↗</a></header>
+<main>
+  <section class="heading"><div><p class="eyebrow">SERVICE OVERVIEW</p><h1>운영 현황</h1><p class="subtitle">전체 이용 흐름을 살펴보고, 필요한 회원 자료를 찾아보세요.</p></div><div class="toolbar"><label for="audience">이용자</label><select id="audience"><option value="all">전체</option><option value="member">회원</option><option value="guest">비회원</option></select><label for="days">통계 기간</label><select id="days"><option value="1">오늘</option><option value="7">최근 7일</option><option value="30" selected>최근 30일</option><option value="90">최근 90일</option></select><button id="refresh">새로고침</button></div></section>
+  <p id="status" role="status" aria-live="polite">운영자 권한을 확인하고 있습니다.</p>
+  <div id="content" hidden>
+    <article class="card maintenance-card">
+      <div><h2>홈페이지 점검 안내</h2><p class="hint">체크하면 홈페이지 방문자에게 점검 중 팝업이 표시됩니다.</p></div>
+      <label class="maintenance-toggle"><input id="maintenanceEnabled" type="checkbox" disabled><span>점검 중</span></label>
+      <p id="maintenanceStatus" class="hint" role="status" aria-live="polite">상태를 불러오고 있습니다.</p>
+    </article>
+    <section id="metrics" class="metrics" aria-label="주요 현황"></section>
+    <div class="tabs" role="tablist" aria-label="운영 화면"><button id="overviewTab" role="tab" aria-selected="true" aria-controls="overviewPanel">전체 현황</button><button id="membersTab" role="tab" aria-selected="false" aria-controls="membersPanel" tabindex="-1">회원 자료</button><button id="reportsTab" role="tab" aria-selected="false" aria-controls="reportsPanel" tabindex="-1">기업 리포트</button></div>
+    <section id="overviewPanel" role="tabpanel" aria-labelledby="overviewTab">
+      <article class="card"><h2>회원·비회원 비교</h2><p class="hint">선택한 기간에 통계 참여한 이용자의 기록 · 방문은 사람 수가 아닙니다.</p><div class="table-scroll"><table><thead><tr><th>이용자</th><th>방문</th><th>화면 조회</th><th>기능 실행</th></tr></thead><tbody id="audienceComparison"></tbody></table></div></article>
+      <article class="card"><div class="card-heading"><div><h2>일별 이용 추이</h2><p class="hint">활동이 없는 날짜도 포함해 표시합니다.</p></div><label class="compact-control">표시 항목 <select id="trendMetric"><option value="visits">방문</option><option value="page_views">화면 조회</option><option value="active_members">활동 회원</option><option value="guest_visits">비회원 방문</option></select></label></div><div id="trend"></div><details class="daily-detail"><summary>날짜별 수치 보기</summary><div class="table-scroll"><table><thead><tr><th>날짜</th><th>방문</th><th>화면 조회</th><th>활동 회원</th><th>비회원 방문</th></tr></thead><tbody id="daily"></tbody></table></div></details></article>
+      <section class="columns">
+        <article class="card"><div class="card-heading"><div><h2>기능별 이용</h2><p class="hint">선택한 이용자 구분의 기록 · 통계 참여 기준</p></div><label class="compact-control">기준 <select id="featureMetric"><option value="views">화면 조회</option><option value="runs">실행</option><option value="saves">저장</option><option value="members">활동 회원</option><option value="guest_visits">비회원 방문</option></select></label></div><div id="featureChart"></div><details class="daily-detail"><summary>기능별 전체 수치 보기</summary><label class="compact-control">기능 찾기 <input type="search" id="featureQuery" placeholder="기능 이름" maxlength="70"> <span role="status" id="featureCount"></span></label><div class="table-scroll"><table><thead><tr><th>기능</th><th>조회</th><th>실행</th><th>저장</th><th>회원</th><th>비회원 방문</th></tr></thead><tbody id="featureTable"></tbody></table></div></details></article>
+        <article class="card"><div class="card-heading"><div><h2>회원의 저장 자료</h2><p class="hint">자료를 보유한 회원 수 · 현재 전체 회원 기준</p></div><button class="text-button" id="openMembers">회원 찾기 →</button></div><div id="dataChart"></div><p class="hint chart-note">한 회원이 여러 종류의 자료를 저장하면 각 항목에 포함됩니다. 선택한 통계 기간과 별도로 현재 저장 상태를 집계합니다.</p></article>
+      </section>
+      <section class="columns"><article class="card"><h2>행동별 기록</h2><div id="events"></div></article><article class="card"><h2>자주 분석한 종목</h2><div id="stocks"></div></article></section>
+      <p class="footnote">방문은 30분간 활동이 없으면 새 방문으로 집계합니다. 방문 수는 사람 수와 다릅니다. 이용 통계는 수집에 동의한 회원과 비회원의 기록입니다. 비회원은 로그인하지 않은 방문으로 분류하며 동일인이 여러 방문에 포함될 수 있습니다. 로그인 전후 방문은 각각 구분합니다. 비회원의 과거 이용은 소급 집계하지 않으며, 비회원의 브라우저 저장 자료는 조회하지 않습니다. 회원·자료 보유 수는 이용자 필터와 별도로 전체 회원 기준입니다.</p>
+    </section>
+    <section id="membersPanel" role="tabpanel" aria-labelledby="membersTab" hidden>
+      <article class="card"><div class="card-heading"><div><h2>회원 찾기</h2><p class="hint">이메일이나 계정 ID의 일부로 검색할 수 있습니다.</p></div></div><form id="customerSearch" class="search-form"><label class="sr-only" for="customerQuery">이메일 또는 계정 ID</label><input id="customerQuery" type="search" placeholder="이메일 또는 계정 ID 검색" maxlength="150" autocomplete="off"><button type="submit" id="searchButton">검색</button><button type="button" id="clearSearch" class="secondary">초기화</button></form><p id="customerStatus" class="hint" role="status" aria-live="polite"></p><div class="table-scroll"><table class="customer-table"><thead><tr><th>회원 / 계정 ID</th><th>가입일</th><th>최근 로그인</th><th>저장 자료</th></tr></thead><tbody id="customers"></tbody></table></div><div class="paging"><button id="previous">이전</button><span id="pageNumber"></span><button id="next">다음</button></div></article>
+      <article class="card member-detail" id="detail" hidden></article>
+    </section>
+    <section id="reportsPanel" role="tabpanel" aria-labelledby="reportsTab" hidden>
+      <article class="card"><div class="card-heading"><div><h2>기업 리포트</h2><p class="hint">운영자 검수 중 · 회원 공개 전에는 운영자만 만들고 볼 수 있습니다. 투자 의견·목표주가는 다루지 않습니다.</p></div><a class="text-button" href="/company-report">새 리포트 만들기 (단계 검토) →</a></div><p id="reportsStatus" class="hint" role="status" aria-live="polite"></p></article>
+      <section id="reportMetrics" class="metrics" aria-label="기업 리포트 현황"></section>
+      <article class="card"><h2>저장된 리포트 (전체 회원)</h2><p class="hint">같은 기업·같은 기준 공시는 덮어쓰지 않고 새 버전으로 저장됩니다.</p><div class="table-scroll"><table class="report-table"><thead><tr><th>기업 / 기준 공시</th><th>버전</th><th>진행 방식</th><th>남은 확인</th><th>만든 계정</th><th>저장</th><th>파일</th></tr></thead><tbody id="reportRows"></tbody></table></div></article>
+    </section>
+  </div>
+</main>
+<script type="module" src="/admin.js"></script>
+</body></html>

@@ -1,0 +1,3855 @@
+/* Precomputed existing font scaling; no runtime stylesheet rewrite. */
+
+
+
+
+
+
+body:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.brand:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+.nav-item:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.collapse-button:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.collapse-button span:where(:not(.material-symbols-rounded)){font-size:max(26px,calc(var(--reading-size,18px) + 7.5px));}
+
+
+.topbar h1:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+
+
+
+
+
+kbd:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+.status-strip:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.eyebrow:where(:not(.material-symbols-rounded)),.section-kicker:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.market-card h2:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.data-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.market-main strong:where(:not(.material-symbols-rounded)){font-size:max(32px,calc(var(--reading-size,18px) + 12px));}
+.market-main span:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.market-main small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.chart-row dl:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.tag:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.section-heading h2:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+.step-pill:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.form-row > label:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.segmented button:where(:not(.material-symbols-rounded)),.time-options button:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+.range-action p:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.mini-chart:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+
+
+
+.link-button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+.quality-item strong:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.quality-item small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.quality-item time:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.quality-note:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.preset-market:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.preset-card h3:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.preset-card p:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.preset-card footer:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+table:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+.site-footer:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1150px){
+
+
+
+
+
+
+}
+@media (max-width: 767px){
+
+
+
+.topbar h1:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+
+
+
+
+.market-times:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.market-main strong:where(:not(.material-symbols-rounded)){font-size:max(27px,calc(var(--reading-size,18px) + 8.25px));}
+
+
+
+
+
+
+
+
+
+.bottom-nav a:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+}
+@media (prefers-reduced-motion: reduce){}
+
+
+
+
+.default-pattern-note:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.default-pattern-card .link-button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.default-pattern-card .link-button .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+@media (max-width: 1150px){}
+@media (max-width: 767px){
+
+
+}
+
+
+
+.market-card h2 small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+.material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.nav-item > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+.collapse-button > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+.mobile-menu > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+.global-search > .search-icon:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.icon-button > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(23px,calc(var(--reading-size,18px) + 5.25px));}
+.text-button > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+
+.select-like .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+
+.outline-primary .mini-chart:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.primary-action .material-symbols-rounded:where(:not(.material-symbols-rounded)),.link-button .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+.tag .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.quality-item > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+
+
+.quality-item > .material-symbols-rounded.arrow:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.quality-note > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+
+
+.halt-source:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.halt-category-label:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+@media (max-width: 600px){
+
+
+
+
+
+}
+.star-button > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+.table-status .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.bottom-nav .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+
+
+.feature-header h2:where(:not(.material-symbols-rounded)){font-size:max(26px,calc(var(--reading-size,18px) + 7.5px));}
+.feature-header h2 small:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.error-state > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(46px,calc(var(--reading-size,18px) + 22.5px));}
+
+
+
+
+
+
+.indicator-toggles button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.indicator-toggles .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.selection-footer:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.selection-footer .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+
+.price-summary strong:where(:not(.material-symbols-rounded)){font-size:max(28px,calc(var(--reading-size,18px) + 9px));}
+
+
+
+
+.evidence-list li > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(21px,calc(var(--reading-size,18px) + 3.75px));}
+
+
+.analysis-disclaimer:where(:not(.material-symbols-rounded)),.security-note:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.analysis-disclaimer .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+
+.save-drawer p:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.save-drawer label:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+.reference-meta dt:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.search-settings label:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.results-card > .section-heading > span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.empty-state > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(40px,calc(var(--reading-size,18px) + 18px));}
+
+
+
+
+.result-table:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.total-score:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.hero-score:where(:not(.material-symbols-rounded)){font-size:max(44px,calc(var(--reading-size,18px) + 21px));}
+.hero-score small:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.metric-card > span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.metric-card > strong:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+
+
+
+
+
+
+
+
+
+.backtest-metrics .hash:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+
+.equity-chart text:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.rule-list .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.settings-total:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.security-note > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+.security-note span:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+@media (max-width: 1100px){
+
+
+
+}
+@media (max-width: 767px){
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.feature-header h2:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}}
+
+
+
+
+.year-level small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.year-level strong:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+.tools-drawer-head p:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.tool-setting-row > button > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+.tool-setting-row small:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.candle-color-settings label:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+@media (max-width: 1100px){
+
+}
+@media (max-width: 767px){
+
+
+}
+
+
+.tool-interpretation-title > span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.tool-interpretation header strong:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.tool-interpretation header b:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.tool-interpretation p:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+.search-progress-copy > span .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(23px,calc(var(--reading-size,18px) + 5.25px));}
+
+
+.search-progress-copy > b:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+.search-progress-static > #searchProgressCount:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.library-summary strong:where(:not(.material-symbols-rounded)){font-size:max(30px,calc(var(--reading-size,18px) + 10.5px));}
+.library-summary span:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.saved-tool-list span:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+.recent-summary-grid strong:where(:not(.material-symbols-rounded)){font-size:max(24px,calc(var(--reading-size,18px) + 6px));}
+.recent-summary-grid span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.history-toolbar > span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.history-table:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.activity-badge .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.history-actions .icon-button .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+@media (max-width: 767px){
+
+
+
+
+}
+
+
+.weight-total > span small:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+.withdrawal-dialog h2:where(:not(.material-symbols-rounded)){font-size:max(24px,calc(var(--reading-size,18px) + 6px));}
+
+
+
+
+
+
+
+
+
+@media (max-width: 767px){
+
+
+
+}
+
+
+.login-brand:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.login-card h1:where(:not(.material-symbols-rounded)){font-size:max(26px,calc(var(--reading-size,18px) + 7.5px));}
+.login-card p:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.login-continue:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.login-card .login-note:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+@media (max-width: 480px){
+.login-card h1:where(:not(.material-symbols-rounded)){font-size:max(23px,calc(var(--reading-size,18px) + 5.25px));}}
+
+
+
+
+
+
+
+
+.my-summary strong:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+
+
+
+
+
+
+.watch-stock > span:first-child:where(:not(.material-symbols-rounded)),.watch-stock > small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.watch-stock strong:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1000px){
+
+.my-summary span:not(.material-symbols-rounded):where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+@media (max-width: 767px){
+
+
+
+
+.my-summary strong:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+
+
+.my-summary .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+
+}
+@media (max-width: 767px){
+}
+
+
+
+
+.portfolio-summary strong:where(:not(.material-symbols-rounded)){font-size:max(21px,calc(var(--reading-size,18px) + 3.75px));}
+
+
+.portfolio-chart table:where(:not(.material-symbols-rounded)),.portfolio-extra table:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.portfolio-donut span:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+.portfolio-holding dt:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-holding dd:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 900px){
+}
+@media (max-width: 600px){
+
+
+
+
+
+
+.portfolio-basis:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+.portfolio-search-status:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-chart h3:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.portfolio-chart-hint:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.portfolio-chart-center small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-chart-center strong:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+.portfolio-chart-center span:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+.portfolio-slice-label:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.portfolio-chart table:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+.portfolio-stock-chart .portfolio-chart-center strong:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+@media (max-width: 700px){
+
+.portfolio-chart table:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-chart h3:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}}
+
+
+
+
+
+
+.latest-basis:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.decision-verdict p:where(:not(.material-symbols-rounded)),.decision-evidence p:where(:not(.material-symbols-rounded)),.decision-evidence li:where(:not(.material-symbols-rounded)),.latest-range p:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.decision-evidence h4:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.tool-interpretation summary:where(:not(.material-symbols-rounded)),.latest-range summary:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.insight-panel .price-summary strong:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+
+
+
+
+
+
+.technical-synthesis h4:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.technical-synthesis p:where(:not(.material-symbols-rounded)),.technical-synthesis li:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.technical-synthesis summary:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+.insight-panel .decision-verdict:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.state-dimensions small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.state-dimensions strong:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.summary-metrics dt:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.summary-metrics dd strong:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.summary-metrics dd small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.next-check > span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.next-check .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.next-check p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.analysis-detail-link:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.analysis-detail-link .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.summary-scope:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.analysis-detail-heading h3:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.analysis-detail-heading > span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.analysis-details .technical-synthesis h4:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.analysis-details .technical-synthesis p:where(:not(.material-symbols-rounded)),.analysis-details .technical-synthesis li:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.phase-facts > strong:where(:not(.material-symbols-rounded)),.synthesis-next > strong:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.tool-reading-hint:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.analysis-details .tool-interpretation summary:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.tool-summary strong:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.tool-summary b:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.analysis-details .tool-interpretation p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.tool-calculation > strong:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+@media (max-width: 1100px){
+
+}
+@media (max-width: 767px){
+
+
+.analysis-detail-heading h3:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+}
+
+
+
+
+.price-line-color:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+body.home-layout:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-layout .brand:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+
+.home-layout .nav-item:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-layout .collapse-button:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-layout .topbar h1:where(:not(.material-symbols-rounded)){font-size:max(21px,calc(var(--reading-size,18px) + 3.75px));}
+
+.home-layout .global-search input:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-layout kbd:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-layout .site-footer:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+.home-dashboard .status-strip:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .market-times:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+.home-dashboard .market-card h2:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.home-dashboard .market-card h2 small:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .eyebrow:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .data-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-dashboard .market-main strong:where(:not(.material-symbols-rounded)){font-size:max(36px,calc(var(--reading-size,18px) + 15px));}
+.home-dashboard .market-main span:where(:not(.material-symbols-rounded)),.home-dashboard .market-main small:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-dashboard .chart-row dl:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-dashboard .tag:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-dashboard .section-heading h2:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+
+.home-dashboard .step-pill:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .link-button:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-dashboard .form-row > label:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-dashboard .segmented button:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .select-like:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.home-dashboard .time-options button:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .outline-primary:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .range-action p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .primary-action:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+.home-dashboard table:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard th:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-dashboard td small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .recent th:nth-child(3):where(:not(.material-symbols-rounded)),.home-dashboard .recent td:nth-child(3):where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .table-status:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.home-dashboard .preset-market:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .preset-card h3:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .preset-card p:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .preset-card footer:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .default-pattern-card .link-button:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.home-dashboard .quality-card .section-heading h2:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+
+.home-dashboard .quality-item strong:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .quality-item small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .quality-item time:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-dashboard .quality-note:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+@media (min-width: 768px) and (max-width: 1200px){
+
+
+
+
+
+
+
+}
+@media (min-width: 768px) and (max-width: 960px){
+
+
+
+
+}
+@media (max-width: 767px){
+
+
+.home-layout .topbar h1:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+
+
+.home-dashboard .status-strip:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .market-times:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-dashboard .market-main strong:where(:not(.material-symbols-rounded)){font-size:max(32px,calc(var(--reading-size,18px) + 12px));}
+
+
+
+
+
+
+
+
+.home-dashboard .form-row > label:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-dashboard .range-action p:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .section-heading h2:where(:not(.material-symbols-rounded)){font-size:max(21px,calc(var(--reading-size,18px) + 3.75px));}
+
+
+
+
+.home-layout .site-footer:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-layout .bottom-nav a:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+
+
+
+
+
+
+
+
+.notification-panel h2:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.notification-panel h2 span:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.notification-panel header p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.notification-toolbar:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.notification-panel .link-button:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+.notification-meta:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.notification-row h3:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.notification-row p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.notification-panel > footer:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.notification-empty > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(36px,calc(var(--reading-size,18px) + 15px));}
+.notification-empty strong:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.notification-empty p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+.display-settings-grid h3:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.display-options > p:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+
+
+
+
+
+.display-size-option strong:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+.display-size-option > small:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.display-default:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.display-storage-note:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85))!important;}
+#displaySaveStatus:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.display-preview-heading > span:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.preferences-form h3:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.preferences-form article > p:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+.preference-field small:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1100px){
+}
+@media (max-width: 767px){
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html[data-reading-size] .bottom-nav a:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85))!important;}
+
+
+
+}
+@media (max-width: 767px){
+.home-layout .topbar h1:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 600px){}
+.chart-context:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.portfolio-manager .portfolio-basis:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.portfolio-manager .portfolio-holding h3:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+.portfolio-manager .portfolio-holding dd:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-manager .portfolio-holding details:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-manager .portfolio-labels span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+.portfolio-manager .portfolio-chart-center strong:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.portfolio-manager .portfolio-chart-center span:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+@media (max-width: 600px){
+
+
+
+}
+
+
+
+.home-layout .nav-subitem:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.nav-subitem > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+
+@media (max-width: 1100px){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 768px) and (max-width: 1100px){
+}
+@media (max-width: 767px){
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.home-dashboard .recent table:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .recent th:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-dashboard .recent td small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-dashboard .recent td:nth-child(3):where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-dashboard .recent td:last-child:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-dashboard .recent .table-status:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+@media (max-width: 767px){
+
+
+
+
+}
+@media (prefers-reduced-motion: reduce){
+}
+
+
+
+
+@media (max-width: 767px){
+
+
+
+body.mobile-nav-open .sidebar .brand > span:last-child:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+
+body.mobile-nav-open .sidebar .nav-item .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(24px,calc(var(--reading-size,18px) + 6px));}
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 420px){
+
+}
+
+.easy-card h3:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.easy-card p:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+.easy-card small:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+@media (prefers-color-scheme: dark){}
+@media (max-width: 767px){
+.easy-card p:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+
+
+
+
+.global-search select:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.search-market-note:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.analysis-price-comparison h4:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.analysis-selected-prices dt:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.analysis-selected-prices dd:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.analysis-price-comparison small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.analysis-latest-price > strong:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+
+
+
+.global-market-meta:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.global-market-basis:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+@media (max-width: 1000px){}
+@media (max-width: 767px){.global-search select:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+}
+
+
+
+@media (max-width: 650px){
+}
+
+
+
+
+.pattern-search-controls h3:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.pattern-search-controls > p:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.pattern-weight-grid > label:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pattern-weight-grid small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.pattern-weight-grid output:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pattern-ratios:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.pattern-candidate-bar label:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.pattern-candidate-bar > span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pattern-score-summary:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pattern-score-summary > strong:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+#patternScoreEvidence details:where(:not(.material-symbols-rounded)),.pattern-excluded:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.pattern-v:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.pv-tools label:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.pv-hint:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.pv-range label:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.pv-range small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.pv-head h3:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.pv-head small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pv-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pv-legend:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+.pv-tip:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.pv-foot:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pv-foot b:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+.pv-foot small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+@media (max-width: 1200px){
+
+}
+@media (max-width: 600px){
+
+.pv-head h3:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+.pv-tip:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+}
+
+.pattern-minimum label:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.pattern-minimum small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+@media (max-width: 600px){}
+
+.pattern-theme-settings label:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+@media (max-width: 650px){
+}
+.pattern-run-status:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pattern-run-status > strong:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+.similarity-guide:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.similarity-guide h4:where(:not(.material-symbols-rounded)),.similarity-breakdown h4:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+.similarity-guide small:where(:not(.material-symbols-rounded)),.similarity-breakdown small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.similarity-breakdown:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.similarity-breakdown table:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+@media (max-width: 600px){
+
+.similarity-breakdown table:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+
+.pattern-mode-switch button:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.pattern-easy .pattern-search-controls > h3:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.pattern-easy .pattern-search-controls > p:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+.easy-purpose strong:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.easy-purpose small:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.easy-ratio-card:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.easy-ratio-title > span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.easy-ratio-values:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+#easyModifiedItems:where(:not(.material-symbols-rounded)),#easyInputStatus:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.easy-controls-links button:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+#easyGuide > summary:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.easy-reference-summary:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.easy-reference-summary p:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.easy-reference-summary small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.easy-feature-explanations:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.easy-feature-explanations p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.easy-stale-notice:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.easy-result-summary:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.easy-result-summary small:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.easy-result-heading h3:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.easy-result-heading strong:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+
+.pattern-easy .pattern-minimum:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pattern-easy .pattern-minimum small:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.pattern-easy-workspace .results-actions button:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+@media (max-width: 1300px){
+}
+@media (max-width: 650px){
+
+
+.easy-ratio-values:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.easy-ratio-title > strong:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.easy-controls-links button:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+}
+.pattern-job-notice:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.pattern-job-notice strong:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.pattern-job-actions .link-button:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+@media (max-width: 767px){}
+.pv-data-info:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.pv-data-status span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.pv-data-notice:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pv-data-explanation:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+@media (max-width: 650px){
+.pv-data-info dl:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+
+@media (max-width: 767px){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (min-width: 1700px){}
+@media (max-width: 1150px){
+}
+@media (max-width: 767px){
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+@media (max-width: 420px){
+}
+
+
+
+
+
+
+
+
+@media (max-width: 767px){
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 767px){
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+@media (max-width: 767px){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.pv-flow-overview p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.pv-flow-legend small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pv-flow-legend strong:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.pv-data-details:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+@media (min-width: 1000px){}
+
+
+
+
+
+.pv-flow-values:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+@media (max-width: 600px){
+
+
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 600px){
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 600px){}
+@media (min-width: 1000px){}
+
+
+
+
+
+
+
+.btv:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv small:where(:not(.material-symbols-rounded)),.btv-muted:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv .feature-header h2:where(:not(.material-symbols-rounded)){font-size:max(26px,calc(var(--reading-size,18px) + 7.5px));}
+
+.btv-reference strong:where(:not(.material-symbols-rounded)){font-size:max(21px,calc(var(--reading-size,18px) + 3.75px));}
+
+
+.btv-data:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.btv-inputs label:where(:not(.material-symbols-rounded)),.btv-add label:where(:not(.material-symbols-rounded)),.btv-result-toolbar label:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.btv-help:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.btv-targets small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.btv-cost:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-cost span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-run-info b:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.btv-run-info p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.btv-main h3:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.btv-main .section-heading p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-segments button:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.btv-plain-result span:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-plain-result strong:where(:not(.material-symbols-rounded)){font-size:max(36px,calc(var(--reading-size,18px) + 15px));}
+.btv-plain-result p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-start-note b:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-start-note span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.btv-readout:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-case-heading p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.btv-case > b:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-case small:where(:not(.material-symbols-rounded)),.btv-case span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-case div > b:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-case strong:where(:not(.material-symbols-rounded)){font-size:max(26px,calc(var(--reading-size,18px) + 7.5px));}
+
+.btv-detail > p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-meta:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.btv-forward p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.btv-stage-grid b:where(:not(.material-symbols-rounded)){font-size:max(23px,calc(var(--reading-size,18px) + 5.25px));}
+
+
+
+@media (max-width: 1250px){}
+@media (max-width: 900px){
+
+
+
+
+
+.btv-plain-result strong:where(:not(.material-symbols-rounded)){font-size:max(30px,calc(var(--reading-size,18px) + 10.5px));}
+
+
+
+
+}
+@media (max-width: 520px){
+
+.btv .metric-card > strong:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+.btv .feature-header h2:where(:not(.material-symbols-rounded)){font-size:max(23px,calc(var(--reading-size,18px) + 5.25px));}
+.btv-main h3:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.btv-reference strong:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+
+}
+
+
+.btv-theme-picker label:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-selected-themes > span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-selected-themes button:where(:not(.material-symbols-rounded)),.btv-member-list button:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+.btv-composition summary:where(:not(.material-symbols-rounded)),.btv-custom-settings summary:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-composition p:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-member-list > span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-member-list small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+@media (max-width: 650px){
+
+
+
+}
+
+
+.btv-summary h3:where(:not(.material-symbols-rounded)){font-size:max(21px,calc(var(--reading-size,18px) + 3.75px));}
+.btv-summary-top p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-summary-controls > div > span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-summary-basis:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.btv-summary-metrics span:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-summary-metrics strong:where(:not(.material-symbols-rounded)){font-size:max(32px,calc(var(--reading-size,18px) + 12px));}
+.btv-summary-metrics small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-summary-insight:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-summary-note:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-summary-grid h3:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+.btv-distribution-footer:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.btv-benchmark-row:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-benchmark-row strong:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.btv-benchmark-difference:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-benchmark-difference strong:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.btv-market-exclusions:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+@media (max-width: 1100px){
+
+}
+@media (max-width: 650px){
+
+
+
+.btv-summary-metrics strong:where(:not(.material-symbols-rounded)){font-size:max(27px,calc(var(--reading-size,18px) + 8.25px));}
+
+.btv-summary-controls .btv-segments button:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.btv-benchmark-row strong:where(:not(.material-symbols-rounded)),.btv-benchmark-difference strong:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.btv-summary h3:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}}
+
+
+
+
+@media (max-width: 600px){
+}
+
+
+.bt-pattern-dialog h2:where(:not(.material-symbols-rounded)){font-size:max(24px,calc(var(--reading-size,18px) + 6px));}
+.bt-pattern-dialog p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.bt-picker-query:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.bt-picker-card h4:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+.bt-picker-preview #btPickerMeta:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+@media (max-width: 700px){
+
+
+
+.bt-picker-tabs button:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+}
+
+
+
+
+
+.btv-reference #btReference [data-bars]:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+@media (max-width: 700px){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 650px){
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 900px){
+
+}
+
+.portfolio-history .ph-storage:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-history h3:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.portfolio-history small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.portfolio-history .ph-comparison label:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history select:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.portfolio-history .ph-metric > span:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-metric strong:where(:not(.material-symbols-rounded)){font-size:max(24px,calc(var(--reading-size,18px) + 6px));}
+
+
+
+
+
+.portfolio-history .ph-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-history .ph-selected-value:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-history .ph-axis:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-point-label:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-history .ph-point-role:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-history .ph-legend:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-history .ph-chart-hint:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-history .ph-events strong:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-events small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-info:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-history .ph-table:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-table th:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-history .ph-table td small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-table-note:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-history summary:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-history .ph-filters button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.portfolio-history .ph-record strong:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.portfolio-history .ph-record-name:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-record small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-record-tag:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.portfolio-history .ph-guide h3:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-guide p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-warning:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-history .ph-empty > span:where(:not(.material-symbols-rounded)){font-size:max(40px,calc(var(--reading-size,18px) + 18px));}
+
+
+
+.portfolio-history .ph-dialog h2:where(:not(.material-symbols-rounded)){font-size:max(23px,calc(var(--reading-size,18px) + 5.25px));}
+.portfolio-history .ph-dialog p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-dialog label:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.portfolio-history .ph-save-summary:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-save-summary strong:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+@media (max-width: 1250px){
+
+
+
+
+}
+@media (max-width: 900px){
+
+}
+@media (max-width: 600px){
+
+.portfolio-history .feature-header h2:where(:not(.material-symbols-rounded)){font-size:max(24px,calc(var(--reading-size,18px) + 6px));}
+.portfolio-history .feature-header p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-history .mypage-actions button:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-storage:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.portfolio-history .ph-metric strong:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.portfolio-history .ph-metric > span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-metric small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.portfolio-history h3:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.portfolio-history .ph-selected-value:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 767px){
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 600px){
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 767px){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1100px){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 767px){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 650px){
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 1100px){}
+@media (max-width: 600px){
+
+}
+@media (prefers-reduced-motion: reduce){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html[data-app-layout="mobile"][data-reading-size] .bottom-nav > :is(a, .mobile-all-menu):where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85))!important;}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html[data-app-layout="mobile"] .analysis-toolbar #downloadChart:where(:not(.material-symbols-rounded)),html[data-app-layout="mobile"] .ml-analysis-options:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+html[data-app-layout="mobile"] .chart-context:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+html[data-app-layout="mobile"] #financialBody .financial-table-scroll table:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+html[data-app-layout="mobile"] #financialBody .financial-table-scroll tbody th[scope="row"]:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+html[data-app-layout="mobile"] #financialBody .financial-table-scroll tbody td:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+html[data-app-layout="mobile"] #financialBody .financial-table-scroll tbody td:nth-of-type(3):where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+@media (max-width: 380px){
+
+
+html[data-app-layout="mobile"] .mobile-feature-actions button:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+
+
+
+
+
+
+
+
+
+.home-display-dialog-head h2:where(:not(.material-symbols-rounded)){font-size:max(21px,calc(var(--reading-size,18px) + 3.75px));}
+
+
+.home-display-close > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.home-display-help:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+.home-display-option-label:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-display-option > small:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-display-preview > span:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-display-preview p:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.home-display-status:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-display-apply:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.topbar-account a:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.topbar-mypage .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+@media (max-width: 767px){
+
+
+
+}
+@media (max-width: 480px){
+
+}
+
+
+.home-start-head h2:where(:not(.material-symbols-rounded)){font-size:max(26px,calc(var(--reading-size,18px) + 7.5px));}
+.home-start-head p:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-start-field select:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-start-field input:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+.home-start-go:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+
+
+.home-start-path small:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-start-path strong:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.home-start-path span:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.home-start-status:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+@media (max-width: 767px){
+.home-start-head h2:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.home-start-head p:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.home-start-field select:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.home-start-path strong:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}}
+.financial-panel h3:where(:not(.material-symbols-rounded)),.financial-benchmark h3:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.financial-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.financial-ring strong:where(:not(.material-symbols-rounded)){font-size:max(46px,calc(var(--reading-size,18px) + 22.5px));}
+.financial-ring span:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.financial-score-card p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-lead:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+
+
+
+
+
+
+
+.financial-area-grid h3:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-area-grid h3 small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-area-grid strong:where(:not(.material-symbols-rounded)){font-size:max(28px,calc(var(--reading-size,18px) + 9px));}
+.financial-area-grid strong small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-area-grid p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+.financial-table-scroll table:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.financial-table-scroll th:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.financial-metadata dt:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-metadata dd:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.financial-footnote:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.financial-benchmark > p:where(:not(.material-symbols-rounded)),.financial-benchmark details:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-model-note:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+@media (max-width: 1100px){
+
+}
+@media (max-width: 767px){
+
+
+
+
+.financial-area-grid strong:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+
+
+.financial-lead:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}}
+
+
+
+
+
+
+
+
+.financial-ring strong.financial-withheld:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+.financial-score-card details:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.financial-area-heading:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+.financial-overview-heading:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.financial-score-grid h3:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-score-grid .financial-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-score-grid strong:where(:not(.material-symbols-rounded)){font-size:max(34px,calc(var(--reading-size,18px) + 13.5px));}
+.financial-score-grid strong small:where(:not(.material-symbols-rounded)),.financial-score-value span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.financial-score-value strong:where(:not(.material-symbols-rounded)){font-size:max(42px,calc(var(--reading-size,18px) + 19.5px));}
+.financial-score-value .financial-withheld:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+.financial-score-grid p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.financial-summary-label:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-summary h3:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.financial-summary p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-comparison:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.financial-comparison strong:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.financial-table-scroll tbody th:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.financial-evidence h4:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.financial-evidence p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.financial-evidence small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.financial-source > summary:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.financial-source > summary span:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.financial-calculation:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+@media (max-width: 1200px){
+
+.financial-score-value strong:where(:not(.material-symbols-rounded)){font-size:max(38px,calc(var(--reading-size,18px) + 16.5px));}
+
+
+
+}
+@media (max-width: 1000px){
+
+
+}
+@media (max-width: 767px){
+
+
+
+.financial-summary h3:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+.financial-score-grid strong:where(:not(.material-symbols-rounded)){font-size:max(28px,calc(var(--reading-size,18px) + 9px));}
+
+.financial-table-scroll table:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+}
+@media (max-width: 420px){
+
+}
+.trade-page:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.trade-page body:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+.trade-page .brand:where(:not(.material-symbols-rounded)){font-size:max(21px,calc(var(--reading-size,18px) + 3.75px));}
+
+
+
+
+
+.trade-page .nav-title:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .nav-item.active:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .nav-item small:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .side-foot:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .side-foot strong:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .crumb:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.trade-page .badge:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .notice:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .eyebrow:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page h1:where(:not(.material-symbols-rounded)){font-size:max(29px,calc(var(--reading-size,18px) + 9.75px));}
+.trade-page h2:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page h3:where(:not(.material-symbols-rounded)){font-size:max(calc(15px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .heading p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .month-control label:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.trade-page .kpi-label:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .kpi-label span:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .value:where(:not(.material-symbols-rounded)){font-size:max(29px,calc(var(--reading-size,18px) + 9.75px));}
+.trade-page .value small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .delta:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .delta b:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.trade-page .section-head small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .legend:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.trade-page .chart text:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .chart-note:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .insight-label:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .insight h3:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.trade-page .insight p:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .chips button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .explore-head p:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .search input:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.trade-page .segmented button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .theme-toolbar small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.trade-page .theme-icon:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+
+.trade-page .theme-name:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-sub:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-rate:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-rate small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-foot:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .detail-title h2:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.trade-page .detail-title p:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.trade-page .detail-stats span:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .detail-stats strong:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.trade-page .detail-stats strong small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .mapping:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .stock-heading h3:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-heading span:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .stock-name:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-name small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-role:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-row button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .relation:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .detail-foot:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .sources:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .empty:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page dialog h2:where(:not(.material-symbols-rounded)){font-size:max(23px,calc(var(--reading-size,18px) + 5.25px));}
+.trade-page dialog p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .mini-analysis div:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+@media (min-width: 1600px){
+}
+@media (max-width: 1150px){
+
+
+
+
+
+
+.trade-page .value:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+}
+@media (max-width: 900px){
+.trade-page .brand:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+.trade-page .nav-item:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+.trade-page .detail-stats strong:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .value:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+
+
+
+}
+@media (max-width: 700px){
+
+
+.trade-page .mobile-brand:where(:not(.material-symbols-rounded)){font-size:max(calc(16px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .notice:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page h1:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+.trade-page .heading p:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.trade-page .value:where(:not(.material-symbols-rounded)){font-size:max(25px,calc(var(--reading-size,18px) + 6.75px));}
+
+.trade-page .delta:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .kpi-label:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .section-head h2:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .legend:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+.trade-page .theme-name:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-sub:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-rate:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-rate small:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .detail-title h2:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.trade-page .detail-title .badge:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .detail-stats strong:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+.trade-page .stock-name:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-role:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .chart-note:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+.trade-page .notice button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.trade-page .country-heading h3:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .country-heading button:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .country-note:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .country-row:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .country-row strong:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .data-warning:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+.trade-page .theme-sub:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+@media (max-width: 900px){}
+@media (max-width: 700px){
+
+
+
+
+
+
+.trade-page .theme-sub:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .stock-heading span:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .detail-stats strong:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}}
+
+
+.trade-page .availability b:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .availability small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .availability-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.trade-page .theme-name .availability-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(8px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+@media (max-width: 700px){
+
+
+.trade-page .availability b:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .availability-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-name .availability-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(7px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+}
+
+
+.trade-page .theme-share:where(:not(.material-symbols-rounded)){font-size:max(19px,calc(var(--reading-size,18px) + 2.25px));}
+.trade-page .theme-metrics small:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-growth:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+.trade-page .theme-sub:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+@media (max-width: 1150px) and (min-width: 701px){
+
+.trade-page .theme-name:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-share:where(:not(.material-symbols-rounded)){font-size:max(17px,calc(var(--reading-size,18px) + 0.75px));}
+.trade-page .theme-metrics small:where(:not(.material-symbols-rounded)){font-size:max(calc(9px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-growth:where(:not(.material-symbols-rounded)){font-size:max(calc(8px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+@media (max-width: 700px){
+
+
+.trade-page .theme-name:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-share:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+.trade-page .theme-sub:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-growth:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-metrics small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .theme-name .availability-badge:where(:not(.material-symbols-rounded)){font-size:max(calc(8px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 700px){
+
+.trade-page .stock-row button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}}
+
+
+
+.trade-page #chart svg text:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85))!important;}
+
+
+
+@media (max-width: 700px){
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.trade-page .stock-types button:where(:not(.material-symbols-rounded)),.trade-page .stock-pagination button:where(:not(.material-symbols-rounded)),.trade-page .stock-empty button:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.trade-page .stock-search input:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-order-note:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.trade-page .stock-card-title b:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-card-title small:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .stock-tags span:where(:not(.material-symbols-rounded)){font-size:max(calc(10px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .stock-card .stock-role:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-source:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .stock-card .trade-stock-actions button:where(:not(.material-symbols-rounded)){font-size:max(calc(11px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+.trade-page .stock-pagination:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .stock-empty:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+@media (max-width: 700px){
+
+
+}
+
+
+
+.trade-page .page-location:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .page-basis-tag:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+.trade-page .data-basis:where(:not(.material-symbols-rounded)){font-size:max(calc(14px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .data-basis small:where(:not(.material-symbols-rounded)){font-size:max(calc(12px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+.trade-page .data-basis p:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+.maintenance-dialog h2:where(:not(.material-symbols-rounded)){font-size:max(24px,calc(var(--reading-size,18px) + 6px));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+html[data-app-layout="mobile"] .topbar > h1:where(:not(.material-symbols-rounded)){font-size:max(20px,calc(var(--reading-size,18px) + 3px));}
+
+
+
+
+
+
+
+html[data-app-layout="mobile"] .topbar-account a:where(:not(.material-symbols-rounded)){font-size:max(calc(13px * var(--reading-scale,1.125)),calc(var(--reading-size,18px) * .85));}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.sidebar.market-navigation .market-nav-heading > .material-symbols-rounded:where(:not(.material-symbols-rounded)){font-size:max(22px,calc(var(--reading-size,18px) + 4.5px));}
+
+.sidebar.market-navigation .market-nav-heading > .market-nav-chevron:where(:not(.material-symbols-rounded)){font-size:max(18px,calc(var(--reading-size,18px) + 1.5px));}
+
+
+
+
+
+
+@media (min-width: 768px) and (max-width: 1200px){
+}
+@media (max-width: 767px){
+
+}
+@media (prefers-reduced-motion: reduce){}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 767px){
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
